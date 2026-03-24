@@ -98,7 +98,6 @@ $RECYCLE.BIN/
 # Mac crap
 .DS_Store
 
-lib/
 out/
 *.exe
 *.zip
