@@ -37,7 +37,7 @@
 	<figcaption>An example userlist containing some user rules, as viewed in Notepad.</figcaption>
 </figure>
 
-<p>As mentioned in <a href="BOSS%20Readme.html#gui-urm">The User Rules Manager</a>, user rules can be used to customise BOSS's sorting of plugins and the messages attached to them. To recap, user rules can do the following:
+<p>User rules can be used to customise BOSS's sorting of plugins and the messages attached to them. User rules can do the following:
 
 <ol>
 	<li><i>Sort plugins relative to other plugins.</i> You can both override the positions of plugins BOSS recognises and sort plugins that are unrecognised.
@@ -173,7 +173,7 @@ if you wanted to reference the group of plugins that begins with <code>\BeginGro
 <code class="box">DISABLE ADD: MyMod.esp
 AFTER: Unofficial Oblivion Patch.esp
 </code>
-<p>Would result in MyMod.esp not being sorted after Unofficial Oblivon Patch.esp. The <code>DISABLE</code> keyword should be used instead of silent comments to stop a rule being applied because the latter makes the rule invisible to the GUI's User Rule Manager whereas the former does not.
+<p>Would result in MyMod.esp not being sorted after Unofficial Oblivon Patch.esp. The <code>DISABLE</code> keyword should be used instead of silent comments to stop a rule being applied.
 
 <h3 id="syntax-sort">The Sort Line</h3>
 <p>If a rule's rule keyword is ADD or OVERRIDE, it can sort plugins and should include a <em>sort line</em> directly below the rule line. If the rule keyword is FOR, the rule <b>must not</b> include a sort line. A rule may only contain one sort line. The sort line has the structure:
@@ -272,10 +272,10 @@ bgBalancingEVOptionalNPCDiversity, Vanilla.esp
 <p>While the <a href="#syntax">Rule Definition Syntax</a> section gave you most of the rules of defining rules, here are some further general notes on defining rules that may not be evident:
 
 <ol>
-	<li>Blank lines or lines beginning with <code>//</code> in your userlist will be ignored by BOSS. You can use blank lines to improve the formatting of your userlist, and use the <code>//</code> line start to provide comments. <strong>Using the GUI's User Rules Manager strips all comments from your userlist.</strong>
+	<li>Blank lines or lines beginning with <code>//</code> in your userlist will be ignored by BOSS. You can use blank lines to improve the formatting of your userlist, and use the <code>//</code> line start to provide comments.
 		<ul>
 			<li>You can also begin lines with <code>\</code> instead of <code>//</code> to have the same effect, and comment out multiple lines by enclosing them between <code>/*</code> and <code>*/</code>.
-			<li>It is better to use the <code>DISABLE</code> keyword to disable rules, as this means that they are still visible to the GUI's User Rule Manager without being applied, though their syntax is still checked.
+			<li>It is better to use the <code>DISABLE</code> keyword to disable rules, as this means that they are not applied while their syntax is still checked.
 		</ul>
 	<li>User rules are case-insensitive. The only exception is the message object, which will retain its case when displayed in the BOSS Log.
 	<li>If a rule's rule plugin is not installed in your Data folder, the rule will be skipped.

@@ -11,17 +11,6 @@
 	<!--<h2>Contents</h2>-->
 	<li><a href="#intro">Introduction</a>
 	<li><a href="#install">Installation &amp; Uninstallation</a>
-	<li><a href="#gui">The Graphical User Interface</a>
-	<ol>
-		<li><a href="#gui-startup">Startup</a>
-		<li><a href="#gui-main">The Main Window</a>
-		<li><a href="#gui-urm">The User Rules Manager</a>
-		<ol>
-			<li><a href="#gui-urm-what">What Everything Does</a>
-			<li><a href="#gui-urm-how">How To Create A Rule</a>
-		</ol>
-		<li><a href="#gui-settings">The Settings Window</a>
-	</ol>
 	<li><a href="#bosslog">The BOSS Log</a>
 	<ol>
 		<li><a href="#bosslog-common">Common Features</a>
@@ -56,194 +45,8 @@
 
 <h2 id="install">Installation &amp; Uninstallation</h2>
 <p>BOSS can be installed using its automated installer, or manually. To install BOSS manually, extract the <q>BOSS</q> folder the downloaded archive contains to a location of your choice. Make sure that you have the appropriate file permissions for the directory you choose, see the <a href="#appendix-d">File Permissions</a> section for more information. Note that if you install the BOSS folder to the same location as a supported game's executable, BOSS will only run for that game by default, and will not ask you to choose which game it should run for, even if you have other supported games installed.
-<p>See the <a href="#gui">The Graphical User Interface</a> or <a href="#cli">The Command Line Interface</a> sections for information on running BOSS.
+<p>See the <a href="#cli">The Command Line Interface</a> section for information on running BOSS.
 <p>If BOSS was installed using the installer, then use the uninstaller linked to in the Start Menu to uninstall BOSS. If BOSS was installed manually, simply delete the files from the location you chose to install to.
-
-<h2 id="gui">The Graphical User Interface</h2>
-<p>The <abbr title="Graphical User Interface">GUI</abbr> provides a simple way to run BOSS while allowing access to its various settings and more powerful features without having to manually edit any files. It can be launched by clicking the <q>BOSS GUI</q> Start Menu link (if you installed BOSS using the installer) or by running the <q>BOSS GUI.exe</q> found in the BOSS folder.
-<h3 id="gui-startup">Startup</h3>
-<p>When you first run the GUI, you may be presented with the following dialog.
-
-<figure>
-	<img alt="select game" src="images/GUI-Select-Game.png">
-	<figcaption>The Select Game dialog.</figcaption>
-</figure>
-
-<p>This dialog is displayed if you did not install the BOSS folder next to a supported game's executable and you have either not run the GUI before, or it cannot find the game that you last ran it for. Pick the game that you want to run BOSS for, and click <q>OK</q>. If you select a game marked <q>(not detected)</q> then you will only be able to download the latest masterlist for that game, and not sort any plugins.
-<p>After you have selected a game and clicked <q>OK</q>, the dialog will close and you will be presented with the GUI's main window.
-<h3 id="gui-main">The Main Window</h3>
-
-<figure>
-	<img alt="main window" src="images/GUI-Main.png">
-	<figcaption>The BOSS GUI's main window, containing the most commonly used options.</figcaption>
-</figure>
-
-<p>The title bar of the main window displays which game the GUI is running for: this may also be checked by seeing which game is selected in the <q>Active Game</q> menu.
-<p>The buttons and options are all fairly self-explanatory, but are detailed in the tables below. The <q>Run BOSS</q> button and <q>File&#x2192;Run BOSS</q> menu entry both do exactly the same thing, as do the <q>View BOSS Log</q> button and <q>File&#x2192;View BOSS Log</q> menu entry, and the <q>Edit User Rules</q> button and <q>Edit&#x2192;User Rules...</q> menu entry.
-<p>The behaviour of the <q>Active Game</q> menu requires some explanation. The menu allows you to change which game the GUI is running for without having to close and re-open it. Games that the GUI cannot find are greyed out, and the active game, ie. the one the GUI is running for, is marked with a dot to its left. To change the active game, simply select another game in the list. Setting the run type to <q>Update Masterlist Only</q> will un-grey all the games, allowing any of them to be selected, while changing from <q>Update Masterlist Only</q> to another run type will grey out undetected games again. If an undetected game is active when you change run type, the GUI will automatically switch to the first detected game in the list.
-<p>The run options on the right of the main window decide how BOSS runs. BOSS has three main modes of operation that are mutually exclusive: it can either sort your plugins, only update your masterlist then quit, or undo its changes to your load order. The options specific to each mode of operation are listed under each mode's radio button. When BOSS sorts your plugins, it will re-order the plugins it recognises to their correct positions, putting any plugins it doesn't recognise after them in the same order as they were before BOSS was run.
-
-<table>
-	<thead>
-		<tr>
-			<th>Setting
-			<th>Description
-	<tbody>
-		<tr>
-			<td>Show BOSS Log On Completion
-			<td>If checked, the BOSS Log will automatically be opened when BOSS has finished running.
-		<tr>
-			<td>Display File CRCs
-			<td>If checked, the BOSS Log displays the <abbr title="Cyclic Redundancy Checks">CRCs</abbr> of all the plugins in the Data folder, and of <abbr title="Oblivion Script Extender">OBSE</abbr>/<abbr title="Fallout Script Extender">FOSE</abbr>/<abbr title="New Vegas Script Extender">NVSE</abbr>/<abbr title="Skyrim Script Extender">SKSE</abbr> and its installed plugins if present.
-		<tr>
-			<td>BOSS Log Format
-			<td>This decides both what format of BOSS Log is generated when BOSS is run and what format of BOSS Log the GUI opens when the <q>View BOSS Log</q> button or <q>File&#x2192;View BOSS Log</q> menu item is selected.
-		<tr>
-			<td>Update Masterlist
-			<td>If checked, BOSS will update your masterlist before sorting your plugins.
-		<tr>
-			<td>Perform Trial Run
-			<td>If checked, BOSS simulates its changes to your load order without actually reordering your mods.
-		<tr>
-			<td>Undo Level
-			<td>This decides how many runs of BOSS are to be undone when BOSS is run to undo changes.
-</table>
-
-<table>
-	<thead>
-		<tr>
-			<th colspan="2">Menu Item
-			<th>Description
-	<tbody>
-		<tr>
-			<td rowspan="3">File
-			<td>View BOSS Log
-			<td>Opens the BOSS Log for viewing. The format of BOSS Log that it opens is decided by the format selected in the Output Options box.
-		<tr>
-			<td>Run BOSS
-			<td>Runs BOSS's main functionality with the selected mode of operation and settings.
-		<tr>
-			<td>Quit
-			<td>Quits the GUI.
-		<tr>
-			<td rowspan="2">Edit
-			<td>User Rules...
-			<td>This opens the <q>User Rules Manager</q> window by default, but if the <q>Use User Rules Manager</q> setting in the <q>Settings</q> window is unchecked, your userlist will be opened in your default text editor instead.
-		<tr>
-			<td>Settings...
-			<td>Opens the <q>Settings</q> window.
-		<tr>
-			<td rowspan="6">Active Game
-			<td>None
-			<td>Never selectable. If this menu item is checked, something has gone wrong.
-		<tr>
-			<td>Oblivion
-			<td>Clicking on this will change the game the GUI is running for to TES IV: Oblivion.
-		<tr>
-			<td>Nehrim
-			<td>Clicking on this will change the game the GUI is running for to Nehrim - At Fate's Edge.
-		<tr>
-			<td>Skyrim
-			<td>Clicking on this will change the game the GUI is running for to TES V: Skyrim.
-		<tr>
-			<td>Fallout 3
-			<td>Clicking on this will change the game the GUI is running for to Fallout 3.
-		<tr>
-			<td>Fallout: New Vegas
-			<td>Clicking on this will change the game the GUI is running for to Fallout: New Vegas.
-		<tr>
-			<td rowspan="4">Help
-			<td>Open Main Readme
-			<td>Opens the main readme in your default web browser.
-		<tr>
-			<td>Open User Rules Readme
-			<td>Opens the user rules readme in your default web browser.
-		<tr>
-			<td>View Copyright Licenses
-			<td>Opens the file containing BOSS's copyright licenses in your default text editor.
-		<tr>
-			<td>About BOSS...
-			<td>Displays an <q>About</q> dialog, giving the version number, some copyright and license information, a link to BOSS's website and a short blurb.
-</table>
-
-<h3 id="gui-urm">The User Rules Manager</h3>
-
-<figure>
-	<img alt="user rules editor window" src="images/GUI-User-Rules-Manager.png">
-	<figcaption>The User Rules Manager, a graphical interface for customising how BOSS sorts your plugins and what messages it displays.</figcaption>
-</figure>
-
-<p>BOSS's sorting of your plugins and the messages it displays can be customised using <em>user rules</em>. User rules can:
-
-<ol>
-	<li>Sort plugins relative to other plugins. Plugins can be <code>.esp</code> or <code>.esm</code> files, and you can both override the positions of plugins BOSS recognises and sort plugins that are unrecognised.
-	<li>Sort groups of plugins relative to other groups of plugins. BOSS's masterlist generally lists plugins in thematic groups, which you can override the relative positioning of. You can't create new groups though.
-	<li>Insert plugins into the top or bottom of groups of plugins.
-	<li>Edit the messages BOSS attaches to plugins. You can add new messages or replace existing messages with your own.
-</ol>
-
-<p>The User Rules Manager allows easy management of your user rules without having to know any of their syntax (though if you want to customise messages, you need to know their syntax - fortunately it is pretty simple).
-<h4 id="gui-urm-what">What Everything Does</h4>
-<p>The <q>User Rules</q> box lists any user rules you have created. Rules are applied in the order they are listed, and their order can be changed using the <q>Move Rule Up</q> and <q>Move Rule Down</q> buttons at the bottom of the window. A rule that is greyed out and has its checkbox unchecked is disabled, and will not be applied when BOSS is run. The currently selected rule is highlighted with a grey background.
-<p>If a rule was created to sort a plugin that was not listed in the masterlist, and that plugin was then added to the masterlist in an update, the User Rules Manager will automatically disable the rule when it loads, to signify that the rule is no longer required. You can then choose to re-enable the rule by checking its checkbox, or delete it, by selecting the rule and clicking the <q>Delete Rule</q> button at the bottom of the window.
-<p>Clicking on a rule will load it into the <q>Rule Editor</q> box, where you can then change what it does and either overwrite the existing rule with your edits, using the <q>Save Edited Rule</q> button, or create a new rule from your edits, using the <q>Create New Rule</q> button.
-<p>The <q>Installed Plugins</q> tab lists all the plugins found in the active game's Data folder, listed in load order. The <q>Masterlist</q> tab displays the masterlist contents as a tree list, showing the plugins in their groups. Double clicking on a collapsed group will expand it, showing the plugins and groups it contains, while double clicking on an expanded group will collapse it, hiding the plugins and groups it contains. Selecting a plugin will display the messages attached to it by the masterlist in the <q>Default Plugin Messages</q> box. You can search either list using the search box at the top of each tab. Searching looks for matches from the start of plugin and group names, and is performed when the <code>Enter</code> keyboard key is pressed, and may be cancelled by clicking the grey cross that appears in the search box.
-
-<h4 id="gui-urm-how">How To Create A Rule</h4>
-
-<ol>
-	<li>Drag and drop the plugin or group you want to sort and/or edit messages for from the <q>Installed Plugins</q> or <q>Masterlist</q> tab into the <q>For</q> text box. You can also type the plugin/group name in yourself.
-	<li>If you want to sort the plugin or group, check the <q>Sort Item</q> checkbox.
-	<ul>
-		<li>If you want to sort the plugin/group after another plugin/group, make sure the <q>Sort</q> radio button is selected and choose <q>before</q> or <q>after</q> as desired from the drop down box next to it. Drag and drop (or type in) the plugin/group you want to sort your plugin/group relative to into the text box next to the drop-down box.
-		<li>If the item you're sorting is a plugin, not a group, and you want to insert the plugin into a group, make sure the <q>Insert</q> radio button is selected and choose <q>top</q> or <q>bottom</q> as desired from the drop down box next to it. Then drag and drop the group you want to insert the plugin into from the <q>Masterlist</q> tab into the text box next to the drop-down menu.
-	</ul>
-	<li>If the item you're creating a rule for is a plugin, and you want to edit the messages attached to it, check the <q>Add the following messages</q> checkbox.
-	<ul>
-		<li>Any messages you write in the text box following the checkbox will be added to the plugin in addition to those already attached by the masterlist. If you want to replace the messages attached by the masterlist with your own, also check the <q>Replace Existing Messages</q> checkbox.
-		<li>Any messages you write in the text box must be written using the correct syntax, a summary of which is given in the <a href="BOSS%20Userlist%20Syntax.html#messages">BOSS Message Format</a> section of the Userlist Syntax Readme.
-	</ul>
-</ol>
-
-<p>When you click either of the <q>Create New Rule</q> or <q>Save Edited Rule</q> buttons, the User Rules Manager will check that the rule has valid syntax, and warn you of any errors encountered. Invalid rules will not be saved.
-<p>Once you have finished editing your user rules, use the <q>Save and Exit</q> button to save your changes to your userlist, or the <q>Cancel</q> button to exit without saving.
-<p>Further information on user rules, including the details on their syntax, can be found in the <a href="BOSS%20Userlist%20Syntax.html">BOSS Userlist Syntax</a> document.
-
-<h3 id="gui-settings">The Settings Window</h3>
-
-<figure>
-	<img alt="settings window tab 1" src="images/GUI-Settings.png">
-	<figcaption>The GUI's Settings window.</figcaption>
-</figure>
-
-<p>BOSS's less commonly used settings are found in the Settings window, which can be accessed by clicking <q>Edit&#x2192;Settings...</q> in the main window's menu bar. The settings are grouped into tabs depending on what area of BOSS's behaviour they control. The settings are detailed in the table below.
-
-<table>
-	<thead>
-		<tr>
-			<th>Setting
-			<th>Description
-	<tbody>
-		<tr>
-			<td>Default Game
-			<td>If set to something other than <q>Autodetect</q>, this overrides game autodetection. If the game specified is not detected, BOSS falls back to autodetection, unless BOSS is run with the <q>Masterlist Update Only</q> option selected, in which case BOSS will run successfully whether or not the game is installed.
-		<tr>
-			<td>Language
-			<td>Controls the language BOSS uses in its interfaces. Debug log messages are always displayed in English, and very few of the messages attached to plugins have been translated into other languages. While BOSS supports a German translation, it is not yet included. Inclusion of a German translation is planned for a future release of BOSS.
-		<tr>
-			<td>Game Masterlist URL
-			<td>Each of BOSS's supported games has a setting for where it should download masterlist updates from.
-		<tr>
-			<td>Debug Outout Verbosity
-			<td>The verbosity of the debug output. As values increase, so does verbosity, 'Standard (0)' displays only warning and error messages.
-		<tr>
-			<td>Use User Rules Editor
-			<td>Controls whether the GUI uses the User Rules Editor window to edit user rules or whether it opens the userlist.txt for manual editing.
-		<tr>
-			<td>Close the GUI after running BOSS
-			<td>Controls whether or not the GUI quits after it has run to sort your plugins, update your masterlist or undo changes.
-</table>
-
 
 <h2 id="bosslog">The BOSS Log</h2>
 
@@ -285,7 +88,7 @@
 <p>BOSS will display the version numbers of any plugins that provide them in their description fields. If a plugin supplies no version number, it cannot be displayed. The version numbers may not reflect the actual version of the mod installed - this could either be due to the mod author forgetting to update the description, or due to a mistake in BOSS's detection. As version numbers are supplied by mod authors in a wide range of formats and BOSS has to detect as many as possible, it occasionally identifies parts of some descriptions as version numbers incorrectly. When in doubt, check the version number given in a mod's readme.
 <p>It should be noted that the vast majority of BOSS's mod messages are non-conditional, in that they are not displayed in response to your specific install. For example, a message that gives some of the mod's incompatibilities does not know if you have them installed or not, and a message telling you to do something will not know if it has been done.
 <p>BOSS's mod messages are one of the most important features BOSS provides, acting as a means of providing users with information that they might otherwise not obtain. It is important for a stable, healthy game that you act on any messages that require action. If you think a message suggests an action that is not necessary, report it to an official BOSS thread. While the <abbr title="Wrye Bash, Wrye Flash or Wrye Flash NV">Wrye *ash</abbr> utilities will automatically import and apply Bash Tag suggestions from BOSS, some Bash Tag suggestions can come with conditions and notes that require human intervention, so read the suggestions made thoroughly and adjust tags by hand in <abbr title="Wrye Bash, Wrye Flash or Wrye Flash NV">Wrye *ash</abbr> if necessary.
-<p>Unrecognised mods must be re-ordered by hand using a mod manager such as <abbr title="Nexus Mod Manager">NMM</abbr>/<abbr title="Oblivion Mod Manager">OBMM</abbr>/<abbr title="Fallout Mod Manager">FOMM</abbr> or <abbr title="Wrye Bash, Wrye Flash or Wrye Flash NV">Wrye *ash</abbr>, or using BOSS's <a href="#gui-urm">user rules</a> functionality.
+<p>Unrecognised mods must be re-ordered by hand using a mod manager such as <abbr title="Nexus Mod Manager">NMM</abbr>/<abbr title="Oblivion Mod Manager">OBMM</abbr>/<abbr title="Fallout Mod Manager">FOMM</abbr> or <abbr title="Wrye Bash, Wrye Flash or Wrye Flash NV">Wrye *ash</abbr>, or using BOSS's user rules functionality.
 
 <h3 id="bosslog-html">HTML-Only Features</h3>
 
@@ -371,12 +174,11 @@
 	<figcaption>BOSS's CLI in action.</figcaption>
 </figure>
 
-<p>Like the GUI, when the CLI is run it will first look for any supported games. If BOSS is not installed next to a supported game's executable, and more than one supported game is found, then it will present the user with a dialog in the command line window asking the user to select a game to run for, as seen above. Unlike the GUI, it will not offer to run for games that are not detected.
-<p>Once a game has been selected (if applicable), the CLI's execution is almost identical to what the GUI does when its <q>Run BOSS</q> button is pressed.
-<p><strong>Note:</strong> Depending on your operating system and command line application's settings, BOSS's command line text may not display correctly in some languages, eg. Russian on Windows' command line with default settings will be displayed as gibberish. There are ways of getting around the issue, but they are beyond the scope of this documentation. A quick search on the Internet will yield some of these methods, but for the particular case of using BOSS when this occurs, it is recommended that you use the GUI instead, which does not suffer from this limitation.
+<p>When the CLI is run it will first look for any supported games. If BOSS is not installed next to a supported game's executable, and more than one supported game is found, then it will present the user with a dialog in the command line window asking the user to select a game to run for, as seen above. It will not offer to run for games that are not detected.
+<p><strong>Note:</strong> Depending on your operating system and command line application's settings, BOSS's command line text may not display correctly in some languages, eg. Russian on Windows' command line with default settings will be displayed as gibberish. There are ways of getting around the issue, but they are beyond the scope of this documentation.
 
 <h3 id="cli-cla">Command Line Arguments</h3>
-<p>While the BOSS GUI allows you to specify options using its graphical elements, the CLI uses a combination of the BOSS.ini file and command line arguments to do the same. The syntax for these arguments is:
+<p>The CLI uses a combination of the BOSS.ini file and command line arguments to specify options. The syntax for these arguments is:
 <code class="box">boss [-hVuosctU] [-g [game]] [-r [level]] [-v [level]] [-f [type]]</code>
 
 <table>
@@ -454,7 +256,7 @@
 	<figcaption>An example BOSS.ini, as viewed in Notepad.</figcaption>
 </figure>
 
-<p>Users can edit all of BOSS's settings in the BOSS.ini. This is where BOSS gets its settings from when launching the CLI and the GUI. If BOSS is run and it cannot find a BOSS.ini, it will generate a new one with default settings. If the CLI is run with both a BOSS.ini present and command line parameters set, the command line parameters override the settings in BOSS.ini. The ini is split into the following sections:
+<p>Users can edit all of BOSS's settings in the BOSS.ini. This is where BOSS gets its settings from when launching the CLI. If BOSS is run and it cannot find a BOSS.ini, it will generate a new one with default settings. If the CLI is run with both a BOSS.ini present and command line parameters set, the command line parameters override the settings in BOSS.ini. The ini is split into the following sections:
 <h4 id="cli-ini-general">General Settings</h4>
 <p>These settings control miscellaneous areas of BOSS's operation outside of the main sorting functionality.
 
@@ -466,20 +268,6 @@
 			<th>Valid Values
 			<th>Description
 	<tbody>
-		<tr>
-			<td rowspan="2">bUseUserRulesEditor
-			<td rowspan="2"><code>true</code>
-			<td><code>true</code>
-			<td rowspan="2">Controls whether the GUI uses the User Rules Editor window to edit user rules or whether it opens the userlist.txt for manual editing.
-		<tr>
-			<td><code>false</code>
-		<tr>
-			<td rowspan="2">bCloseGUIAfterSorting
-			<td rowspan="2"><code>false</code>
-			<td><code>true</code>
-			<td rowspan="2">Controls whether or not the GUI quits after it has run to sort your plugins, update your masterlist or undo changes.
-		<tr>
-			<td><code>false</code>
 		<tr>
 			<td rowspan="5">sLanguage
 			<td rowspan="5"><code>english</code>
@@ -525,7 +313,7 @@
 			<td rowspan="6">sLastGame
 			<td rowspan="6"><code>auto</code>
 			<td><code>auto</code>
-			<td rowspan="6">This setting records the last game that the GUI was run for. If <code>sGame = auto</code> then this setting's value is used to override game selection, providing the specified game can be detected. If the game cannot be detected, or it is set to <code>auto</code>, then game selection occurs as normal.
+			<td rowspan="6">This setting records the last game that BOSS was run for. If <code>sGame = auto</code> then this setting's value is used to override game selection, providing the specified game can be detected. If the game cannot be detected, or it is set to <code>auto</code>, then game selection occurs as normal.
 		<tr>
 			<td><code>Oblivion</code>
 		<tr>
@@ -650,7 +438,7 @@ a problem for which no error message is given, please report the crash or proble
 	<dt>Your browser supports the <q>Settings Memory</q> functionality of the HTML BOSS Log, but all your settings have been lost.
 		<dd>You've emptied your browser's cache, which is where the BOSS Log's settings are stored. If you've lost custom CSS settings, back them up in future. The other things remembered by the BOSS Log can be set back up how you like them in seconds.
 	<dt>When running the BOSS CLI in a non-English language, the text in the command line window is displayed as gibberish.
-		<dd>This is a limitation of the operating system or command line application you are using for the language you are trying to run BOSS in. It is recommended that you run the BOSS GUI instead, which does not suffer from this issue.
+		<dd>This is a limitation of the operating system or command line application you are using for the language you are trying to run BOSS in.
 </dl>
 
 
@@ -735,7 +523,7 @@ To translate the BOSS application:
 	</ul>
 </ul>
 
-<p>The BOSS programs are written in C/C++ and makes use of the <a href="http://www.boost.org/">Boost</a>, <a href="http://libgit2.github.io">libgit2</a>, <a href="http://www.wxwidgets.org/">wxWidgets</a> and <a href="http://utfcpp.sourceforge.net/">UTF8-CPP</a> libraries. Without them, the majority of BOSS's features would probably never have been implemented. BOSS also uses an adaptation of Dirk Jagdmann's implementation of the Alphanum Algorithm developed by Dave Koelle for comparing version strings.
+<p>The BOSS programs are written in C/C++ and makes use of the <a href="http://www.boost.org/">Boost</a>, <a href="http://libgit2.github.io">libgit2</a> and <a href="http://utfcpp.sourceforge.net/">UTF8-CPP</a> libraries. Without them, the majority of BOSS's features would probably never have been implemented. BOSS also uses an adaptation of Dirk Jagdmann's implementation of the Alphanum Algorithm developed by Dave Koelle for comparing version strings.
 
 <h2 id="license">License</h2>
 <p>BOSS is distributed under the <a href="http://www.gnu.org/licenses/gpl.html">GNU General Public License v3.0</a>, aside from the documentation, which is distributed under the <a href="http://www.gnu.org/licenses/fdl.html">GNU Free Documentation License v1.3</a>. For the full text of both licenses, see the included <q>Licenses.txt</q> file.
@@ -809,7 +597,7 @@ A copy of the license is included in the file named "Licenses.txt".</pre>
 	<li>Install the game outside the <q>Program Files</q> (or <q>Program Files (x86)</q> if on 64-bit Windows). UAC prevents unauthorised edits to these folders, so by installing the game outside of them, you remove it from UAC's reach, allowing you to use mods more easily.
 	<li>Deactivate UAC. This can be done from the Control Panel, and will turn UAC off across the whole of your computer. It is up to you whether you feel that you have adequate security measures in place to do this without risk.
 	<li>Give yourself <q>Full Control</q> permissions over your game install folder. This will allow you to make any edits you desire while keeping UAC active and on guard for any edits made by programs you do not run, and also means that you do not need to reinstall your game to a new location.
-	<li>Run BOSS as an Administrator. Right-click the <q>BOSS.exe</q> and <q>BOSS GUI.exe</q>, and select <q>Run as administrator</q>.
+	<li>Run BOSS as an Administrator. Right-click <q>BOSS.exe</q> and select <q>Run as administrator</q>.
 </ol>
 
 <p>For those that wish to take the third option and give themselves <q>Full Control</q> permissions, here is a guide:

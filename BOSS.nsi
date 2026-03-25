@@ -253,11 +253,9 @@ LangString TEXT_USERFILES ${LANG_SIMPCHINESE} "BOSS的userlist和BOSS.ini文件�
 		StrCmp $0 ":\Program Files (x86)" 0 +5
 		SetRegView 64
 		File "bin\Release-64\boss.exe"
-		File "bin\Release-64\boss_gui.exe"
-		Goto +4
+		Goto +3
 		SetRegView 32
 		File "bin\Release-32\boss.exe"
-		File "bin\Release-32\boss_gui.exe"
 
 		;Now install readme files.
 		SetOutPath "$INSTDIR\Docs"
@@ -273,10 +271,6 @@ LangString TEXT_USERFILES ${LANG_SIMPCHINESE} "BOSS的userlist和BOSS.ini文件�
 
 		;Now install readme images.
 		SetOutPath "$INSTDIR\Docs\images"
-		File "Docs\images\GUI-Main.png"
-		File "Docs\images\GUI-Select-Game.png"
-		File "Docs\images\GUI-Settings.png"
-		File "Docs\images\GUI-User-Rules-Manager.png"
 		File "Docs\images\HTML-Log.png"
 		File "Docs\images\Userlist.png"
 		File "Docs\images\Ini.png"
@@ -398,7 +392,6 @@ LangString TEXT_USERFILES ${LANG_SIMPCHINESE} "BOSS的userlist和BOSS.ini文件�
 		SetShellVarContext all
 		CreateDirectory "$SMPROGRAMS\BOSS"
 		CreateShortCut "$SMPROGRAMS\BOSS\BOSS.lnk" "$INSTDIR\boss.exe"
-		CreateShortCut "$SMPROGRAMS\BOSS\BOSS GUI.lnk" "$INSTDIR\boss_gui.exe"
 		CreateShortCut "$SMPROGRAMS\BOSS\Uninstall.lnk" "$INSTDIR\Uninstall.exe"
 		CreateDirectory "$SMPROGRAMS\BOSS\Docs"
 		CreateShortCut "$SMPROGRAMS\BOSS\Docs\Main ReadMe.lnk" "$INSTDIR\Docs\BOSS Readme.html"
@@ -433,7 +426,6 @@ LangString TEXT_USERFILES ${LANG_SIMPCHINESE} "BOSS的userlist和BOSS.ini文件�
 
 		;Remove main executables.
 		Delete "$INSTDIR\boss.exe"
-		Delete "$INSTDIR\boss_gui.exe"
 
 		;Remove readme files.
 		Delete "$INSTDIR\Docs\BOSS Masterlist Syntax.html"
@@ -446,10 +438,6 @@ LangString TEXT_USERFILES ${LANG_SIMPCHINESE} "BOSS的userlist和BOSS.ini文件�
 		Delete "Docs\css\readme_aux.css"
 
 		;Remove readme images.
-		Delete "$INSTDIR\Docs\images\GUI-Main.png"
-		Delete "$INSTDIR\Docs\images\GUI-Select-Game.png"
-		Delete "$INSTDIR\Docs\images\GUI-Settings.png"
-		Delete "$INSTDIR\Docs\images\GUI-User-Rules-Manager.png"
 		Delete "$INSTDIR\Docs\images\HTML-Log.png"
 		Delete "$INSTDIR\Docs\images\Userlist.png"
 		Delete "$INSTDIR\Docs\images\Ini.png"
@@ -542,15 +530,12 @@ LangString TEXT_USERFILES ${LANG_SIMPCHINESE} "BOSS的userlist和BOSS.ini文件�
 		DeleteRegKey HKCU "Software\Microsoft\Windows\CurrentVersion\App Management\ARPCache\BOSS"
 		DeleteRegValue HKCR "Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR"
 		DeleteRegValue HKCR "Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR\boss.exe"
-		DeleteRegValue HKCR "Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR\boss_gui.exe"
 		DeleteRegValue HKCR "Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR\Uninstall.exe"
 		DeleteRegValue HKCU "Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR"
 		DeleteRegValue HKCU "Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR\boss.exe"
-		DeleteRegValue HKCU "Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR\boss_gui.exe"
 		DeleteRegValue HKCU "Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache" "$INSTDIR\Uninstall.exe"
 		DeleteRegValue HKCU "Software\Microsoft\Windows\ShellNoRoam\MuiCache" "$INSTDIR"
 		DeleteRegValue HKCU "Software\Microsoft\Windows\ShellNoRoam\MuiCache" "$INSTDIR\boss.exe"
-		DeleteRegValue HKCU "Software\Microsoft\Windows\ShellNoRoam\MuiCache" "$INSTDIR\boss_gui.exe"
 		DeleteRegValue HKCU "Software\Microsoft\Windows\ShellNoRoam\MuiCache" "$INSTDIR\Uninstall.exe"
 
 		;Delete Start Menu folder.

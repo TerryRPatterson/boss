@@ -344,627 +344,63 @@ msgstr  ""
 msgid   "Critical Error: "
 msgstr  ""
 
-#: src/common/game.cpp:916 src/gui/main_window.cpp:551
-#: src/gui/main_window.cpp:608 src/gui/main_window.cpp:661 src/boss_cli.cpp:357
+#: src/common/game.cpp:916
+#: src/boss_cli.cpp:357
 #: src/boss_cli.cpp:424 src/boss_cli.cpp:470 src/boss_cli.cpp:512
 msgid   "Check the Troubleshooting section of the ReadMe for more information "
         "and possible solutions."
 msgstr  ""
 
-#: src/common/game.cpp:917 src/gui/main_window.cpp:552
-#: src/gui/main_window.cpp:609 src/gui/main_window.cpp:662 src/boss_cli.cpp:358
+#: src/common/game.cpp:917
+#: src/boss_cli.cpp:358
 #: src/boss_cli.cpp:425 src/boss_cli.cpp:471 src/boss_cli.cpp:513
 msgid   "Utility will end now."
 msgstr  ""
 
-#: src/gui/settings_window.cpp:48
-msgid   "Standard (0)"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:49
-msgid   "Level 1"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:50
-msgid   "Level 2"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:51
-msgid   "Level 3"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:53
-msgid   "Autodetect"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:75
-msgid   "Use User Rules Manager"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:77
-msgid   "Close the GUI after running BOSS"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:97
-msgid   "Default Game:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:99
-msgid   "Language:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:101
-msgid   "Debug Output Verbosity:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:103
-msgid   "Oblivion Masterlist URL:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:105
-msgid   "Nehrim Masterlist URL:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:107
-msgid   "Skyrim Masterlist URL:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:109
-msgid   "Fallout 3 Masterlist URL:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:111
-msgid   "Falllout: New Vegas Masterlist URL:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:118
-msgid   "Language settings will be applied after the BOSS GUI is restarted."
-msgstr  ""
-
-#: src/gui/settings_window.cpp:123
-msgid   "OK"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:124 src/gui/user_rule_editor.cpp:563
-msgid   "Cancel"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:131
-msgid   "The higher the verbosity level, the more information is outputted to "
-        "BOSSDebugLog.txt."
-msgstr  ""
-
-#: src/gui/main_window.cpp:125
-#, boost-format
-msgid   "Error: %1% Details: %2%"
-msgstr  ""
-
-#: src/gui/main_window.cpp:126 src/gui/main_window.cpp:176
-#: src/gui/main_window.cpp:190 src/gui/main_window.cpp:692
-#: src/gui/main_window.cpp:715 src/gui/main_window.cpp:850
-#: src/gui/main_window.cpp:865 src/gui/user_rule_editor.cpp:123
-#: src/gui/user_rule_editor.cpp:130 src/gui/user_rule_editor.cpp:139
-#: src/gui/user_rule_editor.cpp:146 src/gui/user_rule_editor.cpp:283
-#: src/gui/user_rule_editor.cpp:442 src/gui/user_rule_editor.cpp:480
-#: src/gui/user_rule_editor.cpp:759 src/gui/user_rule_editor.cpp:786
-msgid   "BOSS: Error"
-msgstr  ""
-
-#: src/gui/main_window.cpp:175
-#, boost-format
-msgid   "Error: could not apply translation: %1%"
-msgstr  ""
-
-#: src/gui/main_window.cpp:189
-msgid   "Error: The BOSS GUI is already running. This instance will now quit."
-msgstr  ""
-
-#: src/gui/main_window.cpp:215
-msgid   " (not detected)"
-msgstr  ""
-
-#: src/gui/main_window.cpp:221 src/boss_cli.cpp:338
+#: src/boss_cli.cpp:338
 msgid   "Please pick which game to run BOSS for:"
 msgstr  ""
 
-#: src/gui/main_window.cpp:222
-msgid   "BOSS: Select Game"
-msgstr  ""
-
-#: src/gui/main_window.cpp:260
-msgid   "Plain Text"
-msgstr  ""
-
-#: src/gui/main_window.cpp:262
-msgid   "Last Run"
-msgstr  ""
-
-#: src/gui/main_window.cpp:263
-msgid   "2nd Last Run"
-msgstr  ""
-
-#: src/gui/main_window.cpp:270
-msgid   "&View BOSS Log"
-msgstr  ""
-
-#: src/gui/main_window.cpp:271
-msgid   "Opens your BOSSlog."
-msgstr  ""
-
-#: src/gui/main_window.cpp:273
-msgid   "&Run BOSS"
-msgstr  ""
-
-#: src/gui/main_window.cpp:274
-msgid   "Runs BOSS with the options you have chosen."
-msgstr  ""
-
-#: src/gui/main_window.cpp:277
-msgid   "&Quit"
-msgstr  ""
-
-#: src/gui/main_window.cpp:278
-msgid   "Quit BOSS."
-msgstr  ""
-
-#: src/gui/main_window.cpp:279
-msgid   "&File"
-msgstr  ""
-
-#: src/gui/main_window.cpp:283
-msgid   "&User Rules..."
-msgstr  ""
-
-#: src/gui/main_window.cpp:284
-msgid   "Opens your userlist in your default text editor."
-msgstr  ""
-
-#: src/gui/main_window.cpp:286
-msgid   "&Settings..."
-msgstr  ""
-
-#: src/gui/main_window.cpp:287
-msgid   "Opens the Settings window."
-msgstr  ""
-
-#: src/gui/main_window.cpp:288
-msgid   "&Edit"
-msgstr  ""
-
-#: src/gui/main_window.cpp:292
-msgid   "Switch to running BOSS for Oblivion."
-msgstr  ""
-
-#: src/gui/main_window.cpp:294
-msgid   "Switch to running BOSS for Nehrim."
-msgstr  ""
-
-#: src/gui/main_window.cpp:296
-msgid   "Switch to running BOSS for Skyrim."
-msgstr  ""
-
-#: src/gui/main_window.cpp:298
-msgid   "Switch to running BOSS for Fallout 3."
-msgstr  ""
-
-#: src/gui/main_window.cpp:300
-msgid   "Switch to running BOSS for Fallout: New Vegas."
-msgstr  ""
-
-#: src/gui/main_window.cpp:301
-msgid   "&Active Game"
-msgstr  ""
-
-#: src/gui/main_window.cpp:305
-msgid   "Open &Main Readme"
-msgstr  ""
-
-#: src/gui/main_window.cpp:306
-msgid   "Opens the main BOSS readme in your default web browser."
-msgstr  ""
-
-#: src/gui/main_window.cpp:308
-msgid   "Open &Userlist Syntax Doc"
-msgstr  ""
-
-#: src/gui/main_window.cpp:309
-msgid   "Opens the BOSS userlist syntax documentation in your default web "
-        "browser."
-msgstr  ""
-
-#: src/gui/main_window.cpp:311
-msgid   "Open &Masterlist Syntax Doc"
-msgstr  ""
-
-#: src/gui/main_window.cpp:312
-msgid   "Opens the BOSS masterlist syntax documentation in your default web "
-        "browser."
-msgstr  ""
-
-#: src/gui/main_window.cpp:314
-msgid   "Open &Version History"
-msgstr  ""
-
-#: src/gui/main_window.cpp:315
-msgid   "Opens the BOSS version history in your default web browser."
-msgstr  ""
-
-#: src/gui/main_window.cpp:317
-msgid   "View &Copyright Licenses"
-msgstr  ""
-
-#: src/gui/main_window.cpp:318
-msgid   "View the GNU General Public License v3.0 and GNU Free Documentation "
-        "License v1.3."
-msgstr  ""
-
-#: src/gui/main_window.cpp:321
-msgid   "&About BOSS..."
-msgstr  ""
-
-#: src/gui/main_window.cpp:322
-msgid   "Shows information about BOSS."
-msgstr  ""
-
-#: src/gui/main_window.cpp:323
-msgid   "&Help"
-msgstr  ""
-
-#: src/gui/main_window.cpp:337
-msgid   "Output Options"
-msgstr  ""
-
-#: src/gui/main_window.cpp:342
-msgid   "Show BOSS Log On Completion"
-msgstr  ""
-
-#: src/gui/main_window.cpp:343
-msgid   "Display File CRCs"
-msgstr  ""
-
-#: src/gui/main_window.cpp:344
-msgid   "BOSS Log Format: "
-msgstr  ""
-
-#: src/gui/main_window.cpp:352
-msgid   "Edit User Rules"
-msgstr  ""
-
-#: src/gui/main_window.cpp:353
-msgid   "Run BOSS"
-msgstr  ""
-
-#: src/gui/main_window.cpp:354
-msgid   "View BOSS Log"
-msgstr  ""
-
-#: src/gui/main_window.cpp:363
-msgid   "Run Options"
-msgstr  ""
-
-#: src/gui/main_window.cpp:369
-msgid   "Sort Plugins"
-msgstr  ""
-
-#: src/gui/main_window.cpp:372
-msgid   "Update Masterlist"
-msgstr  ""
-
-#: src/gui/main_window.cpp:373
-msgid   "Perform Trial Run"
-msgstr  ""
-
-#: src/gui/main_window.cpp:378
-msgid   "Update Masterlist Only"
-msgstr  ""
-
-#: src/gui/main_window.cpp:382
-msgid   "Undo Changes"
-msgstr  ""
-
-#: src/gui/main_window.cpp:383
-msgid   "Undo Level: "
-msgstr  ""
-
-#: src/gui/main_window.cpp:392
-msgid   "This decides both the format of BOSSlog generated when you click the "
-        "\"Run BOSS\" button and the BOSSlog format opened when you click the "
-        "\"View BOSSlog\" button."
-msgstr  ""
-
-#: src/gui/main_window.cpp:393
-msgid   "The format of BOSSlog this opens is decided by the setting of the "
-        "\"BOSSlog Format\" Output Option above."
-msgstr  ""
-
-#: src/gui/main_window.cpp:394
-msgid   "Runs BOSS, simulating its changes to your load order, but doesn't "
-        "actually reorder your mods."
-msgstr  ""
-
-#: src/gui/main_window.cpp:446
-msgid   "Ready"
-msgstr  ""
-
-#: src/gui/main_window.cpp:454
-msgid   "BOSS: Settings"
-msgstr  ""
-
-#: src/gui/main_window.cpp:470 src/gui/user_rule_editor.cpp:408
-#: src/gui/user_rule_editor.cpp:430
-msgid   "BOSS: Working..."
-msgstr  ""
-
-#: src/gui/main_window.cpp:471 src/gui/main_window.cpp:530 src/boss_cli.cpp:413
+#: src/boss_cli.cpp:413
 msgid   "BOSS working..."
 msgstr  ""
 
-#: src/gui/main_window.cpp:496 src/gui/user_rule_editor.cpp:414
 #: src/boss_cli.cpp:377
 msgid   "Updating to the latest masterlist from the online repository..."
 msgstr  ""
 
-#: src/gui/main_window.cpp:500 src/boss_cli.cpp:381
+#: src/boss_cli.cpp:381
 #, boost-format
 msgid   "Masterlist updated; at revision: %1%."
 msgstr  ""
 
-#: src/gui/main_window.cpp:504 src/gui/user_rule_editor.cpp:423
 #: src/boss_cli.cpp:385
 msgid   "Error: masterlist update failed."
 msgstr  ""
 
-#: src/gui/main_window.cpp:505 src/gui/user_rule_editor.cpp:424
 #: src/boss_cli.cpp:386
 #, boost-format
 msgid   "Details: %1%"
 msgstr  ""
 
-#: src/gui/main_window.cpp:511 src/boss_cli.cpp:392
+#: src/boss_cli.cpp:392
 #, boost-format
 msgid   "Masterlist updating disabled; at revision: %1%."
 msgstr  ""
 
-#: src/gui/main_window.cpp:550 src/gui/main_window.cpp:607
-#: src/gui/main_window.cpp:660 src/boss_cli.cpp:423 src/boss_cli.cpp:469
+#: src/boss_cli.cpp:423 src/boss_cli.cpp:469
 #: src/boss_cli.cpp:511
 #, boost-format
 msgid   "Critical Error: %1%"
 msgstr  ""
 
-#: src/gui/main_window.cpp:691 src/gui/main_window.cpp:714
-#, boost-format
-msgid   "Error: \"%1%\" cannot be found."
-msgstr  ""
-
-#: src/gui/main_window.cpp:726
-msgid   "Load order sorting for Oblivion, Skyrim, Fallout 3 and Fallout: New "
-        "Vegas."
-msgstr  ""
-
-#: src/gui/main_window.cpp:834 src/gui/user_rule_editor.cpp:401
-#: src/gui/user_rule_editor.cpp:775 src/gui/user_rule_editor.cpp:796
-msgid   "BOSS: User Rules Manager"
-msgstr  ""
-
-#: src/gui/main_window.cpp:849 src/gui/main_window.cpp:864
-#: src/gui/user_rule_editor.cpp:282 src/gui/user_rule_editor.cpp:441
-#: src/gui/user_rule_editor.cpp:479
-#, boost-format
-msgid   "Error: %1%"
-msgstr  ""
-
-#: src/gui/element_ids.cpp:67
-#, boost-format
-msgid   "Downloading masterlist: %1% of %2% objects (%3% KB)"
-msgstr  ""
-
-#: src/gui/element_ids.cpp:69
-msgid   "Are you sure you want to cancel?"
-msgstr  ""
-
-#: src/gui/element_ids.cpp:70
-msgid   "BOSS: Updater"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:122
-msgid   "Rule Syntax Error: Cannot sort a plugin relative to a group."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:129
-msgid   "Rule Syntax Error: Cannot insert into a plugin."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:138
-msgid   "Rule Syntax Error: Cannot sort a group relative to a plugin."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:145
-msgid   "Rule Syntax Error: Cannot insert groups."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:238 src/gui/user_rule_editor.cpp:892
-#: src/gui/user_rule_editor.cpp:914
-msgid   "User Rules Manager"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:250
-#, boost-format
-msgid   "The rule sorting the unrecognised plugin \"%1%\" has been disabled "
-        "as the plugin is now recognised. If you wish to override its "
-        "position in the masterlist, re-enable the rule."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:251
-msgid   "BOSS: Rule Disabled"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:264 src/output/boss_log.cpp:160
+#: src/output/boss_log.cpp:160
 #: src/output/boss_log.cpp:295
 msgid   "User Rules"
 msgstr  ""
 
-#: src/gui/user_rule_editor.cpp:400
-#, boost-format
-msgid   "The User Rules Manager requires the BOSS masterlist for %1% to have "
-        "been downloaded, but it cannot be detected. Do you wish to download "
-        "the latest masterlist now?"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:409 src/gui/user_rule_editor.cpp:431
-msgid   "Initialising User Rules Manager..."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:419
-#, boost-format
-msgid   "Masterlist revision: %1%."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:455
-msgid   "after"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:455
-msgid   "before"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:457
-msgid   "top"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:457
-msgid   "bottom"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:496
-msgid   "Rule Editor"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:499
-msgid   "For"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:503
-msgid   "Sort Item"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:506
-msgid   "Sort"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:512
-msgid   "Insert at the"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:514
-msgid   "of"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:518 src/output/output.cpp:565
+#: src/output/output.cpp:565
 msgid   "Add the following messages:"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:522
-msgid   "Replace existing messages"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:527
-msgid   "Default Plugin Messages"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:547
-msgid   "Installed Plugins"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:548
-msgid   "Masterlist"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:555
-msgid   "Create New Rule"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:556
-msgid   "Save Edited Rule"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:557
-msgid   "Delete Rule"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:559
-msgid   "Move Rule Up"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:560
-msgid   "Move Rule Down"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:562
-msgid   "Save and Exit"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:582
-msgid   "Messages must be entered in the correct format. See the User Rules "
-        "Readme for more information."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:758 src/gui/user_rule_editor.cpp:785
-#, boost-format
-msgid   "Rule Syntax Error: %1% Please correct the mistake before continuing."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:774
-msgid   "Are you sure you want to save your changes to the selected rule?"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:795
-msgid   "Are you sure you want to delete the selected rule?"
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:934
-msgid   "No mod is specified to sort relative to."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:937
-msgid   "Cannot sort a plugin relative to a group."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:943
-msgid   "No group is specified to insert into."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:946
-msgid   "Cannot insert into a plugin."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:953
-msgid   "Cannot add messages when none are given."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:958
-msgid   "No rule mod is specified."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:964
-msgid   "No group is specified to sort relative to."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:967
-msgid   "Cannot sort a group relative to a plugin."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:971
-msgid   "Cannot insert groups."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:976
-msgid   "Cannot add messages to groups."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:982
-msgid   "The rule mod is not being sorted nor having its attached messages "
-        "altered."
 msgstr  ""
 
 #: src/output/boss_log.cpp:157 src/output/boss_log.cpp:188

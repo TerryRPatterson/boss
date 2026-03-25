@@ -111,7 +111,6 @@ CMakeFiles
 cmake_install.cmake
 Makefile
 boss
-boss_gui
 boss_tester
 dlg
 src/config.h

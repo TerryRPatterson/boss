@@ -341,376 +341,28 @@ msgstr  "错误："
 msgid   "Critical Error: "
 msgstr  "严重错误："
 
-#: src/common/game.cpp:916 src/gui/main_window.cpp:551
-#: src/gui/main_window.cpp:608 src/gui/main_window.cpp:661 src/boss_cli.cpp:357
+#: src/common/game.cpp:916
+#: src/boss_cli.cpp:357
 #: src/boss_cli.cpp:424 src/boss_cli.cpp:470 src/boss_cli.cpp:512
 msgid   "Check the Troubleshooting section of the ReadMe for more information "
         "and possible solutions."
 msgstr  "请检查说明文档中问题解决部分的介绍，获取更多相关信息以及可能的解决办"
         "法。"
 
-#: src/common/game.cpp:917 src/gui/main_window.cpp:552
-#: src/gui/main_window.cpp:609 src/gui/main_window.cpp:662 src/boss_cli.cpp:358
+#: src/common/game.cpp:917
+#: src/boss_cli.cpp:358
 #: src/boss_cli.cpp:425 src/boss_cli.cpp:471 src/boss_cli.cpp:513
 msgid   "Utility will end now."
 msgstr  "程序即将关闭。"
 
-#: src/gui/settings_window.cpp:48
-msgid   "Standard (0)"
-msgstr  "标准(0)"
-
-#: src/gui/settings_window.cpp:49
-msgid   "Level 1"
-msgstr  "级别 1"
-
-#: src/gui/settings_window.cpp:50
-msgid   "Level 2"
-msgstr  "级别 2"
-
-#: src/gui/settings_window.cpp:51
-msgid   "Level 3"
-msgstr  "级别 3"
-
-#: src/gui/settings_window.cpp:53
-msgid   "Autodetect"
-msgstr  "自动检测"
-
-#: src/gui/settings_window.cpp:75
-msgid   "Use User Rules Manager"
-msgstr  "使用用户规则管理工具"
-
-#: src/gui/settings_window.cpp:77
-msgid   "Close the GUI after running BOSS"
-msgstr  "排序完成后关闭GUI"
-
-#: src/gui/settings_window.cpp:97
-msgid   "Default Game:"
-msgstr  "默认游戏："
-
-#: src/gui/settings_window.cpp:99
-msgid   "Language:"
-msgstr  "界面语言："
-
-#: src/gui/settings_window.cpp:101
-msgid   "Debug Output Verbosity:"
-msgstr  "调试输出冗长程度："
-
-#: src/gui/settings_window.cpp:103
-msgid   "Oblivion Masterlist URL:"
-msgstr  ""
-
-#: src/gui/settings_window.cpp:105
-#, fuzzy
-#| msgid        "Masterlist"
-msgid           "Nehrim Masterlist URL:"
-msgstr          "masterlist"
-
-#: src/gui/settings_window.cpp:107
-#, fuzzy
-#| msgid        "Masterlist"
-msgid           "Skyrim Masterlist URL:"
-msgstr          "masterlist"
-
-#: src/gui/settings_window.cpp:109
-#, fuzzy
-#| msgid        "Update Masterlist"
-msgid           "Fallout 3 Masterlist URL:"
-msgstr          "更新masterlist"
-
-#: src/gui/settings_window.cpp:111
-#, fuzzy
-#| msgid        "&Fallout: New Vegas"
-msgid           "Falllout: New Vegas Masterlist URL:"
-msgstr          "Fallout: New Vegas"
-
-#: src/gui/settings_window.cpp:118
-msgid   "Language settings will be applied after the BOSS GUI is restarted."
-msgstr  "* 界面语言的修改必须重启才能生效。"
-
-#: src/gui/settings_window.cpp:123
-msgid   "OK"
-msgstr  "确定"
-
-#: src/gui/settings_window.cpp:124 src/gui/user_rule_editor.cpp:563
-msgid   "Cancel"
-msgstr  "取消"
-
-#: src/gui/settings_window.cpp:131
-#, fuzzy
-#| msgid        "The higher the verbosity level, the more information is "
-#|      "outputted to the command line."
-msgid           "The higher the verbosity level, the more information is "
-        "outputted to BOSSDebugLog.txt."
-msgstr          "冗长级别越高，输出到命令栏的内容越多。"
-
-#: src/gui/main_window.cpp:125
-#, boost-format
-msgid   "Error: %1% Details: %2%"
-msgstr  "错误：%1% 详细信息：%2%"
-
-#: src/gui/main_window.cpp:126 src/gui/main_window.cpp:176
-#: src/gui/main_window.cpp:190 src/gui/main_window.cpp:692
-#: src/gui/main_window.cpp:715 src/gui/main_window.cpp:850
-#: src/gui/main_window.cpp:865 src/gui/user_rule_editor.cpp:123
-#: src/gui/user_rule_editor.cpp:130 src/gui/user_rule_editor.cpp:139
-#: src/gui/user_rule_editor.cpp:146 src/gui/user_rule_editor.cpp:283
-#: src/gui/user_rule_editor.cpp:442 src/gui/user_rule_editor.cpp:480
-#: src/gui/user_rule_editor.cpp:759 src/gui/user_rule_editor.cpp:786
-msgid   "BOSS: Error"
-msgstr  "BOSS：错误"
-
-#: src/gui/main_window.cpp:175
-#, boost-format
-msgid   "Error: could not apply translation: %1%"
-msgstr  "错误：无法加载翻译包：%1%"
-
-#: src/gui/main_window.cpp:189
-msgid   "Error: The BOSS GUI is already running. This instance will now quit."
-msgstr  "错误：BOSS GUI 正在运行。当前操作即将退出。"
-
-#: src/gui/main_window.cpp:215
-msgid   " (not detected)"
-msgstr  "(未检测到)"
-
-#: src/gui/main_window.cpp:221 src/boss_cli.cpp:338
+#: src/boss_cli.cpp:338
 msgid   "Please pick which game to run BOSS for:"
 msgstr  "请选择您要BOSS管理的游戏："
 
-#: src/gui/main_window.cpp:222
-msgid   "BOSS: Select Game"
-msgstr  "BOSS：选择游戏"
-
-#: src/gui/main_window.cpp:260
-msgid   "Plain Text"
-msgstr  "纯文本"
-
-#: src/gui/main_window.cpp:262
-msgid   "Last Run"
-msgstr  "最近一次运行"
-
-#: src/gui/main_window.cpp:263
-msgid   "2nd Last Run"
-msgstr  "上上一次运行"
-
-#: src/gui/main_window.cpp:270
-msgid   "&View BOSS Log"
-msgstr  "查看BOSS日志"
-
-#: src/gui/main_window.cpp:271
-msgid   "Opens your BOSSlog."
-msgstr  "打开BOSS日志。"
-
-#: src/gui/main_window.cpp:273
-msgid   "&Run BOSS"
-msgstr  "运行BOSS"
-
-#: src/gui/main_window.cpp:274
-msgid   "Runs BOSS with the options you have chosen."
-msgstr  "按上面的设置运行BOSS。"
-
-#: src/gui/main_window.cpp:277
-msgid   "&Quit"
-msgstr  "退出"
-
-#: src/gui/main_window.cpp:278
-msgid   "Quit BOSS."
-msgstr  "退出BOSS。"
-
-#: src/gui/main_window.cpp:279
-msgid   "&File"
-msgstr  "文件"
-
-#: src/gui/main_window.cpp:283
-msgid   "&User Rules..."
-msgstr  "用户规则"
-
-#: src/gui/main_window.cpp:284
-msgid   "Opens your userlist in your default text editor."
-msgstr  "在系统文本编辑器中打开userlist。"
-
-#: src/gui/main_window.cpp:286
-msgid   "&Settings..."
-msgstr  "设置..."
-
-#: src/gui/main_window.cpp:287
-msgid   "Opens the Settings window."
-msgstr  "打开设置窗口。"
-
-#: src/gui/main_window.cpp:288
-msgid   "&Edit"
-msgstr  "编辑"
-
-#: src/gui/main_window.cpp:292
-msgid   "Switch to running BOSS for Oblivion."
-msgstr  "对Oblivion运行BOSS排序。"
-
-#: src/gui/main_window.cpp:294
-msgid   "Switch to running BOSS for Nehrim."
-msgstr  "对Nehrim运行BOSS排序。"
-
-#: src/gui/main_window.cpp:296
-msgid   "Switch to running BOSS for Skyrim."
-msgstr  "对Skyrim运行BOSS排序。"
-
-#: src/gui/main_window.cpp:298
-msgid   "Switch to running BOSS for Fallout 3."
-msgstr  "对Fallout 3运行BOSS排序。"
-
-#: src/gui/main_window.cpp:300
-msgid   "Switch to running BOSS for Fallout: New Vegas."
-msgstr  "对Fallout: New Vegas运行BOSS排序。"
-
-#: src/gui/main_window.cpp:301
-msgid   "&Active Game"
-msgstr  "当前游戏"
-
-#: src/gui/main_window.cpp:305
-msgid   "Open &Main Readme"
-msgstr  "打开说明文档"
-
-#: src/gui/main_window.cpp:306
-msgid   "Opens the main BOSS readme in your default web browser."
-msgstr  "浏览器打开说明文档。"
-
-#: src/gui/main_window.cpp:308
-msgid   "Open &Userlist Syntax Doc"
-msgstr  "打开Userlist Syntax"
-
-#: src/gui/main_window.cpp:309
-msgid   "Opens the BOSS userlist syntax documentation in your default web "
-        "browser."
-msgstr  "浏览器打开用户规则语法说明。"
-
-#: src/gui/main_window.cpp:311
-msgid   "Open &Masterlist Syntax Doc"
-msgstr  "打开Masterlist Syntax"
-
-#: src/gui/main_window.cpp:312
-msgid   "Opens the BOSS masterlist syntax documentation in your default web "
-        "browser."
-msgstr  "浏览器打开masterlist语法说明。"
-
-#: src/gui/main_window.cpp:314
-msgid   "Open &Version History"
-msgstr  "打开Version History"
-
-#: src/gui/main_window.cpp:315
-msgid   "Opens the BOSS version history in your default web browser."
-msgstr  "浏览器打开BOSS版本历史。"
-
-#: src/gui/main_window.cpp:317
-msgid   "View &Copyright Licenses"
-msgstr  "查看版权许可"
-
-#: src/gui/main_window.cpp:318
-msgid   "View the GNU General Public License v3.0 and GNU Free Documentation "
-        "License v1.3."
-msgstr  "浏览器打开GNU General Public License v3.0和GNU Free Documentation "
-        "License v1.3。"
-
-#: src/gui/main_window.cpp:321
-msgid   "&About BOSS..."
-msgstr  "关于..."
-
-#: src/gui/main_window.cpp:322
-msgid   "Shows information about BOSS."
-msgstr  "显示BOSS相关信息。"
-
-#: src/gui/main_window.cpp:323
-msgid   "&Help"
-msgstr  "帮助"
-
-#: src/gui/main_window.cpp:337
-msgid   "Output Options"
-msgstr  "输出选项"
-
-#: src/gui/main_window.cpp:342
-msgid   "Show BOSS Log On Completion"
-msgstr  "完成后显示BOSS日志"
-
-#: src/gui/main_window.cpp:343
-msgid   "Display File CRCs"
-msgstr  "显示文件CRC"
-
-#: src/gui/main_window.cpp:344
-msgid   "BOSS Log Format: "
-msgstr  "BOSS日志格式："
-
-#: src/gui/main_window.cpp:352
-msgid   "Edit User Rules"
-msgstr  " 编辑用户规则 "
-
-#: src/gui/main_window.cpp:353
-msgid   "Run BOSS"
-msgstr  "   运行BOSS   "
-
-#: src/gui/main_window.cpp:354
-msgid   "View BOSS Log"
-msgstr  "查看BOSS日志"
-
-#: src/gui/main_window.cpp:363
-msgid   "Run Options"
-msgstr  "运行选项"
-
-#: src/gui/main_window.cpp:369
-msgid   "Sort Plugins"
-msgstr  "调整排序"
-
-#: src/gui/main_window.cpp:372
-msgid   "Update Masterlist"
-msgstr  "更新masterlist"
-
-#: src/gui/main_window.cpp:373
-msgid   "Perform Trial Run"
-msgstr  "试运行"
-
-#: src/gui/main_window.cpp:378
-msgid   "Update Masterlist Only"
-msgstr  "仅更新masterlist"
-
-#: src/gui/main_window.cpp:382
-msgid   "Undo Changes"
-msgstr  "恢复修改"
-
-#: src/gui/main_window.cpp:383
-msgid   "Undo Level: "
-msgstr  "恢复级别："
-
-#: src/gui/main_window.cpp:392
-msgid   "This decides both the format of BOSSlog generated when you click the "
-        "\"Run BOSS\" button and the BOSSlog format opened when you click the "
-        "\"View BOSSlog\" button."
-msgstr  "决定单击\"运行BOSS\"按钮后生成的BOSS日志与单击\"查看BOSS日志\"按钮后"
-        "打开的BOSS日志的格式。"
-
-#: src/gui/main_window.cpp:393
-msgid   "The format of BOSSlog this opens is decided by the setting of the "
-        "\"BOSSlog Format\" Output Option above."
-msgstr  "从这边打开的BOSS日志的格式取决于上面\"BOSS日志格式\"的设定。"
-
-#: src/gui/main_window.cpp:394
-msgid   "Runs BOSS, simulating its changes to your load order, but doesn't "
-        "actually reorder your mods."
-msgstr  "运行BOSS，模拟修改排序，但不改变mod的顺序。"
-
-#: src/gui/main_window.cpp:446
-msgid   "Ready"
-msgstr  "已就绪"
-
-#: src/gui/main_window.cpp:454
-msgid   "BOSS: Settings"
-msgstr  "BOSS：设置"
-
-#: src/gui/main_window.cpp:470 src/gui/user_rule_editor.cpp:408
-#: src/gui/user_rule_editor.cpp:430
-msgid   "BOSS: Working..."
-msgstr  "BOSS：正在排序..."
-
-#: src/gui/main_window.cpp:471 src/gui/main_window.cpp:530 src/boss_cli.cpp:413
+#: src/boss_cli.cpp:413
 msgid   "BOSS working..."
 msgstr  "BOSS正在排序..."
 
-#: src/gui/main_window.cpp:496 src/gui/user_rule_editor.cpp:414
 #: src/boss_cli.cpp:377
 #, fuzzy
 #| msgid        "Updating to the latest masterlist from the Google Code "
@@ -719,272 +371,41 @@ msgid           "Updating to the latest masterlist from the online "
         "repository..."
 msgstr          "正从Google Code repository下载最新masterlist...."
 
-#: src/gui/main_window.cpp:500 src/boss_cli.cpp:381
+#: src/boss_cli.cpp:381
 #, fuzzy, boost-format
 #| msgid        "Your masterlist has been updated to revision %1% (%2%)."
 msgid           "Masterlist updated; at revision: %1%."
 msgstr          "您的masterlist已更新到版本%1% (%2%)。"
 
-#: src/gui/main_window.cpp:504 src/gui/user_rule_editor.cpp:423
 #: src/boss_cli.cpp:385
 msgid   "Error: masterlist update failed."
 msgstr  "错误：masterlist更新失败。"
 
-#: src/gui/main_window.cpp:505 src/gui/user_rule_editor.cpp:424
 #: src/boss_cli.cpp:386
 #, boost-format
 msgid   "Details: %1%"
 msgstr  "详细信息：%1%"
 
-#: src/gui/main_window.cpp:511 src/boss_cli.cpp:392
+#: src/boss_cli.cpp:392
 #, fuzzy, boost-format
 #| msgid        "Your masterlist has been updated to revision %1% (%2%)."
 msgid           "Masterlist updating disabled; at revision: %1%."
 msgstr          "您的masterlist已更新到版本%1% (%2%)。"
 
-#: src/gui/main_window.cpp:550 src/gui/main_window.cpp:607
-#: src/gui/main_window.cpp:660 src/boss_cli.cpp:423 src/boss_cli.cpp:469
+#: src/boss_cli.cpp:423 src/boss_cli.cpp:469
 #: src/boss_cli.cpp:511
 #, boost-format
 msgid   "Critical Error: %1%"
 msgstr  "严重错误：%1%"
 
-#: src/gui/main_window.cpp:691 src/gui/main_window.cpp:714
-#, boost-format
-msgid   "Error: \"%1%\" cannot be found."
-msgstr  "错误：找不到\"%1%\"。"
-
-#: src/gui/main_window.cpp:726
-msgid   "Load order sorting for Oblivion, Skyrim, Fallout 3 and Fallout: New "
-        "Vegas."
-msgstr  ""
-
-#: src/gui/main_window.cpp:834 src/gui/user_rule_editor.cpp:401
-#: src/gui/user_rule_editor.cpp:775 src/gui/user_rule_editor.cpp:796
-msgid   "BOSS: User Rules Manager"
-msgstr  "BOSS：用户规则管理工具"
-
-#: src/gui/main_window.cpp:849 src/gui/main_window.cpp:864
-#: src/gui/user_rule_editor.cpp:282 src/gui/user_rule_editor.cpp:441
-#: src/gui/user_rule_editor.cpp:479
-#, boost-format
-msgid   "Error: %1%"
-msgstr  "错误：%1%"
-
-#: src/gui/element_ids.cpp:67
-#, boost-format
-msgid   "Downloading masterlist: %1% of %2% objects (%3% KB)"
-msgstr  ""
-
-#: src/gui/element_ids.cpp:69
-msgid   "Are you sure you want to cancel?"
-msgstr  "您确定要取消？"
-
-#: src/gui/element_ids.cpp:70
-msgid   "BOSS: Updater"
-msgstr  "BOSS：更新工具"
-
-#: src/gui/user_rule_editor.cpp:122
-msgid   "Rule Syntax Error: Cannot sort a plugin relative to a group."
-msgstr  "规则语法错误：不能设置群组的排序参考对象为插件。"
-
-#: src/gui/user_rule_editor.cpp:129
-msgid   "Rule Syntax Error: Cannot insert into a plugin."
-msgstr  "规则语法错误：无法插入到插件中。"
-
-#: src/gui/user_rule_editor.cpp:138
-msgid   "Rule Syntax Error: Cannot sort a group relative to a plugin."
-msgstr  "规则语法错误：不能设置群组的排序参考对象为插件。"
-
-#: src/gui/user_rule_editor.cpp:145
-msgid   "Rule Syntax Error: Cannot insert groups."
-msgstr  "规则语法错误：无法插入群组。"
-
-#: src/gui/user_rule_editor.cpp:238 src/gui/user_rule_editor.cpp:892
-#: src/gui/user_rule_editor.cpp:914
-msgid   "User Rules Manager"
-msgstr  "用户规则管理工具"
-
-#: src/gui/user_rule_editor.cpp:250
-#, boost-format
-msgid   "The rule sorting the unrecognised plugin \"%1%\" has been disabled "
-        "as the plugin is now recognised. If you wish to override its "
-        "position in the masterlist, re-enable the rule."
-msgstr  "因插件\"%1%\"已经可以识别，现在禁止该插件的排序规则。如果您希望修改该"
-        "插件在masterlist的位置，您可以重新开启该规则。"
-
-#: src/gui/user_rule_editor.cpp:251
-msgid   "BOSS: Rule Disabled"
-msgstr  "BOSS：规则已禁止"
-
-#: src/gui/user_rule_editor.cpp:264 src/output/boss_log.cpp:160
+#: src/output/boss_log.cpp:160
 #: src/output/boss_log.cpp:295
 msgid   "User Rules"
 msgstr  "用户规则"
 
-#: src/gui/user_rule_editor.cpp:400
-#, boost-format
-msgid   "The User Rules Manager requires the BOSS masterlist for %1% to have "
-        "been downloaded, but it cannot be detected. Do you wish to download "
-        "the latest masterlist now?"
-msgstr  "用户规则管理器的运行需要先下载游戏%1%的masterlist才能运行，但当前未检"
-        "测到该文件。是否马上下载最新版的masterlist？"
-
-#: src/gui/user_rule_editor.cpp:409 src/gui/user_rule_editor.cpp:431
-msgid   "Initialising User Rules Manager..."
-msgstr  "正在初始化用户规则管理工具..."
-
-#: src/gui/user_rule_editor.cpp:419
-#, boost-format
-msgid   "Masterlist revision: %1%."
-msgstr  ""
-
-#: src/gui/user_rule_editor.cpp:455
-msgid   "after"
-msgstr  "晚于"
-
-#: src/gui/user_rule_editor.cpp:455
-msgid   "before"
-msgstr  "早于"
-
-#: src/gui/user_rule_editor.cpp:457
-msgid   "top"
-msgstr  "群组顶部"
-
-#: src/gui/user_rule_editor.cpp:457
-msgid   "bottom"
-msgstr  "群组底部"
-
-#: src/gui/user_rule_editor.cpp:496
-msgid   "Rule Editor"
-msgstr  "规则编辑器"
-
-#: src/gui/user_rule_editor.cpp:499
-msgid   "For"
-msgstr  "对象"
-
-#: src/gui/user_rule_editor.cpp:503
-msgid   "Sort Item"
-msgstr  "排序对象"
-
-#: src/gui/user_rule_editor.cpp:506
-msgid   "Sort"
-msgstr  "排序"
-
-#: src/gui/user_rule_editor.cpp:512
-msgid   "Insert at the"
-msgstr  "插入到"
-
-#: src/gui/user_rule_editor.cpp:514
-msgid   "of"
-msgstr  "群组："
-
-#: src/gui/user_rule_editor.cpp:518 src/output/output.cpp:565
+#: src/output/output.cpp:565
 msgid   "Add the following messages:"
 msgstr  "添加以下信息："
-
-#: src/gui/user_rule_editor.cpp:522
-msgid   "Replace existing messages"
-msgstr  "替换已存在的信息"
-
-#: src/gui/user_rule_editor.cpp:527
-msgid   "Default Plugin Messages"
-msgstr  "插件默认信息"
-
-#: src/gui/user_rule_editor.cpp:547
-msgid   "Installed Plugins"
-msgstr  "已安装的插件"
-
-#: src/gui/user_rule_editor.cpp:548
-msgid   "Masterlist"
-msgstr  "masterlist"
-
-#: src/gui/user_rule_editor.cpp:555
-msgid   "Create New Rule"
-msgstr  "新建规则"
-
-#: src/gui/user_rule_editor.cpp:556
-msgid   "Save Edited Rule"
-msgstr  "保存修改的规则"
-
-#: src/gui/user_rule_editor.cpp:557
-msgid   "Delete Rule"
-msgstr  "删除规则"
-
-#: src/gui/user_rule_editor.cpp:559
-msgid   "Move Rule Up"
-msgstr  "上移规则"
-
-#: src/gui/user_rule_editor.cpp:560
-msgid   "Move Rule Down"
-msgstr  "下移规则"
-
-#: src/gui/user_rule_editor.cpp:562
-msgid   "Save and Exit"
-msgstr  "保存并退出"
-
-#: src/gui/user_rule_editor.cpp:582
-msgid   "Messages must be entered in the correct format. See the User Rules "
-        "Readme for more information."
-msgstr  "信息必须以正确的格式输入。更多信息查看Userlist Syntax帮助文档。"
-
-#: src/gui/user_rule_editor.cpp:758 src/gui/user_rule_editor.cpp:785
-#, boost-format
-msgid   "Rule Syntax Error: %1% Please correct the mistake before continuing."
-msgstr  "规则语法错误：%1% 请调整错误再继续。"
-
-#: src/gui/user_rule_editor.cpp:774
-msgid   "Are you sure you want to save your changes to the selected rule?"
-msgstr  "您确定要保存对所选规则的修改？"
-
-#: src/gui/user_rule_editor.cpp:795
-msgid   "Are you sure you want to delete the selected rule?"
-msgstr  "您确定要删除所选规则？"
-
-#: src/gui/user_rule_editor.cpp:934
-msgid   "No mod is specified to sort relative to."
-msgstr  "没有定义排序参考对象。"
-
-#: src/gui/user_rule_editor.cpp:937
-msgid   "Cannot sort a plugin relative to a group."
-msgstr  "无法定义插件的排序参考对象为群组。"
-
-#: src/gui/user_rule_editor.cpp:943
-msgid   "No group is specified to insert into."
-msgstr  "未定义要插入的群组。"
-
-#: src/gui/user_rule_editor.cpp:946
-msgid   "Cannot insert into a plugin."
-msgstr  "无法插入到插件中。"
-
-#: src/gui/user_rule_editor.cpp:953
-msgid   "Cannot add messages when none are given."
-msgstr  "无法添加空白信息。"
-
-#: src/gui/user_rule_editor.cpp:958
-msgid   "No rule mod is specified."
-msgstr  "未定义规则对象。"
-
-#: src/gui/user_rule_editor.cpp:964
-msgid   "No group is specified to sort relative to."
-msgstr  "没有定义排序参考对象。"
-
-#: src/gui/user_rule_editor.cpp:967
-msgid   "Cannot sort a group relative to a plugin."
-msgstr  "不能设置群组的排序参考对象为插件。"
-
-#: src/gui/user_rule_editor.cpp:971
-msgid   "Cannot insert groups."
-msgstr  "无法插入群组。"
-
-#: src/gui/user_rule_editor.cpp:976
-msgid   "Cannot add messages to groups."
-msgstr  "无法给群组添加信息。"
-
-#: src/gui/user_rule_editor.cpp:982
-msgid   "The rule mod is not being sorted nor having its attached messages "
-        "altered."
-msgstr  "规则对象未排序或者没有捆绑信息未修改。"
 
 #: src/output/boss_log.cpp:157 src/output/boss_log.cpp:188
 msgid   "Summary"

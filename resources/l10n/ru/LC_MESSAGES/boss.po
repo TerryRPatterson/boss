@@ -352,646 +352,65 @@ msgstr  "Ошибка: "
 msgid   "Critical Error: "
 msgstr  "Критическая ошибка: "
 
-#: src/common/game.cpp:916 src/gui/main_window.cpp:551
-#: src/gui/main_window.cpp:608 src/gui/main_window.cpp:661 src/boss_cli.cpp:357
+#: src/common/game.cpp:916
+#: src/boss_cli.cpp:357
 #: src/boss_cli.cpp:424 src/boss_cli.cpp:470 src/boss_cli.cpp:512
 msgid   "Check the Troubleshooting section of the ReadMe for more information "
         "and possible solutions."
 msgstr  "Проверьте секцию ридми \"Решение проблем\", для большей информации и "
         "возможных решений."
 
-#: src/common/game.cpp:917 src/gui/main_window.cpp:552
-#: src/gui/main_window.cpp:609 src/gui/main_window.cpp:662 src/boss_cli.cpp:358
+#: src/common/game.cpp:917
+#: src/boss_cli.cpp:358
 #: src/boss_cli.cpp:425 src/boss_cli.cpp:471 src/boss_cli.cpp:513
 msgid   "Utility will end now."
 msgstr  "Утилита сейчас закроется."
 
-#: src/gui/settings_window.cpp:48
-msgid   "Standard (0)"
-msgstr  "Стандарт (0)"
-
-#: src/gui/settings_window.cpp:49
-msgid   "Level 1"
-msgstr  "Уровень 1"
-
-#: src/gui/settings_window.cpp:50
-msgid   "Level 2"
-msgstr  "Уровень 2"
-
-#: src/gui/settings_window.cpp:51
-msgid   "Level 3"
-msgstr  "Уровень 3"
-
-#: src/gui/settings_window.cpp:53
-msgid   "Autodetect"
-msgstr  "Автообнаружение"
-
-#: src/gui/settings_window.cpp:75
-msgid   "Use User Rules Manager"
-msgstr  "Менеджер пользовательских правил"
-
-#: src/gui/settings_window.cpp:77
-msgid   "Close the GUI after running BOSS"
-msgstr  "Закрыть GUI после запуска BOSS"
-
-#: src/gui/settings_window.cpp:97
-msgid   "Default Game:"
-msgstr  "Игра по умолч.:"
-
-#: src/gui/settings_window.cpp:99
-msgid   "Language:"
-msgstr  "Язык:"
-
-#: src/gui/settings_window.cpp:101
-msgid   "Debug Output Verbosity:"
-msgstr  "Детализация отладочных сообщений"
-
-#: src/gui/settings_window.cpp:103
-msgid   "Oblivion Masterlist URL:"
-msgstr  "Адрес мастерлиста Oblivion:"
-
-#: src/gui/settings_window.cpp:105
-msgid   "Nehrim Masterlist URL:"
-msgstr  "Адрес мастерлиста Nehrim:"
-
-#: src/gui/settings_window.cpp:107
-msgid   "Skyrim Masterlist URL:"
-msgstr  "Адрес мастерлиста Skyrim:"
-
-#: src/gui/settings_window.cpp:109
-msgid   "Fallout 3 Masterlist URL:"
-msgstr  "Адрес мастерлиста Fallout 3:"
-
-#: src/gui/settings_window.cpp:111
-msgid   "Falllout: New Vegas Masterlist URL:"
-msgstr  "Адрес мастерлиста Falllout: New Vegas:"
-
-#: src/gui/settings_window.cpp:118
-msgid   "Language settings will be applied after the BOSS GUI is restarted."
-msgstr  "Установки языка будут применены после перезапуска BOSS GUI."
-
-#: src/gui/settings_window.cpp:123
-msgid   "OK"
-msgstr  "Принять"
-
-#: src/gui/settings_window.cpp:124 src/gui/user_rule_editor.cpp:563
-msgid   "Cancel"
-msgstr  "Отмена"
-
-#: src/gui/settings_window.cpp:131
-msgid   "The higher the verbosity level, the more information is outputted to "
-        "BOSSDebugLog.txt."
-msgstr  "Более глубокий уровень отладки, больше информации будет выведено в "
-        "BOSSDebugLog.txt."
-
-#: src/gui/main_window.cpp:125
-#, boost-format
-msgid   "Error: %1% Details: %2%"
-msgstr  "Ошибка: %1% Детали: %2%"
-
-#: src/gui/main_window.cpp:126 src/gui/main_window.cpp:176
-#: src/gui/main_window.cpp:190 src/gui/main_window.cpp:692
-#: src/gui/main_window.cpp:715 src/gui/main_window.cpp:850
-#: src/gui/main_window.cpp:865 src/gui/user_rule_editor.cpp:123
-#: src/gui/user_rule_editor.cpp:130 src/gui/user_rule_editor.cpp:139
-#: src/gui/user_rule_editor.cpp:146 src/gui/user_rule_editor.cpp:283
-#: src/gui/user_rule_editor.cpp:442 src/gui/user_rule_editor.cpp:480
-#: src/gui/user_rule_editor.cpp:759 src/gui/user_rule_editor.cpp:786
-msgid   "BOSS: Error"
-msgstr  "BOSS: Ошибка"
-
-#: src/gui/main_window.cpp:175
-#, boost-format
-msgid   "Error: could not apply translation: %1%"
-msgstr  "Ошибка: Невозможно применить перевод: %1%"
-
-#: src/gui/main_window.cpp:189
-msgid   "Error: The BOSS GUI is already running. This instance will now quit."
-msgstr  "Ошибка: BOSS GUI уже запущен. Этот экземпляр будет закрыт."
-
-#: src/gui/main_window.cpp:215
-msgid   " (not detected)"
-msgstr  " (не найдена)"
-
-#: src/gui/main_window.cpp:221 src/boss_cli.cpp:338
+#: src/boss_cli.cpp:338
 msgid   "Please pick which game to run BOSS for:"
 msgstr  "Пожалуйста выберете, для какой игры загрузить BOSS:"
 
-#: src/gui/main_window.cpp:222
-msgid   "BOSS: Select Game"
-msgstr  "BOSS: Выбор игры"
-
-#: src/gui/main_window.cpp:260
-msgid   "Plain Text"
-msgstr  "Обычный текст"
-
-#: src/gui/main_window.cpp:262
-msgid   "Last Run"
-msgstr  "Последний запуск"
-
-#: src/gui/main_window.cpp:263
-msgid   "2nd Last Run"
-msgstr  "Два последних запуска"
-
-#: src/gui/main_window.cpp:270
-msgid   "&View BOSS Log"
-msgstr  "&Лог BOSS"
-
-#: src/gui/main_window.cpp:271
-msgid   "Opens your BOSSlog."
-msgstr  "Открывает ваш лог BOSS"
-
-#: src/gui/main_window.cpp:273
-msgid   "&Run BOSS"
-msgstr  "&Запуск BOSS"
-
-#: src/gui/main_window.cpp:274
-msgid   "Runs BOSS with the options you have chosen."
-msgstr  "Запускает BOSS с выбранными вами опциями."
-
-#: src/gui/main_window.cpp:277
-msgid   "&Quit"
-msgstr  "&Выход"
-
-#: src/gui/main_window.cpp:278
-msgid   "Quit BOSS."
-msgstr  "Выйти из BOSS."
-
-#: src/gui/main_window.cpp:279
-msgid   "&File"
-msgstr  "&Файл"
-
-#: src/gui/main_window.cpp:283
-msgid   "&User Rules..."
-msgstr  "&Пользовательские правила..."
-
-#: src/gui/main_window.cpp:284
-msgid   "Opens your userlist in your default text editor."
-msgstr  "Открывает ваш список правил в редакторе по умолчанию."
-
-#: src/gui/main_window.cpp:286
-msgid   "&Settings..."
-msgstr  "&Настройки..."
-
-#: src/gui/main_window.cpp:287
-msgid   "Opens the Settings window."
-msgstr  "Открывает окно настроек"
-
-#: src/gui/main_window.cpp:288
-msgid   "&Edit"
-msgstr  "&Правка"
-
-#: src/gui/main_window.cpp:292
-msgid   "Switch to running BOSS for Oblivion."
-msgstr  "Переключение на запуск BOSS для Oblivion"
-
-#: src/gui/main_window.cpp:294
-msgid   "Switch to running BOSS for Nehrim."
-msgstr  "Переключение на запуск BOSS для Nehrim"
-
-#: src/gui/main_window.cpp:296
-msgid   "Switch to running BOSS for Skyrim."
-msgstr  "Переключение на запуск BOSS для Skyrim"
-
-#: src/gui/main_window.cpp:298
-msgid   "Switch to running BOSS for Fallout 3."
-msgstr  "Переключение на запуск BOSS для Fallout 3"
-
-#: src/gui/main_window.cpp:300
-msgid   "Switch to running BOSS for Fallout: New Vegas."
-msgstr  "Переключение на запуск BOSS для Fallout: New Vegas."
-
-#: src/gui/main_window.cpp:301
-msgid   "&Active Game"
-msgstr  "&Игра"
-
-#: src/gui/main_window.cpp:305
-msgid   "Open &Main Readme"
-msgstr  "Описание &BOSS"
-
-#: src/gui/main_window.cpp:306
-msgid   "Opens the main BOSS readme in your default web browser."
-msgstr  "Открывает описание программы в браузере по умолчанию."
-
-#: src/gui/main_window.cpp:308
-msgid   "Open &Userlist Syntax Doc"
-msgstr  "Описание &синтаксиса списка правил"
-
-#: src/gui/main_window.cpp:309
-msgid   "Opens the BOSS userlist syntax documentation in your default web "
-        "browser."
-msgstr  "Открывает документацию по списку правил BOSS в браузере по умолчанию."
-
-#: src/gui/main_window.cpp:311
-msgid   "Open &Masterlist Syntax Doc"
-msgstr  "Описание синтаксиса &мастерлиста"
-
-#: src/gui/main_window.cpp:312
-msgid   "Opens the BOSS masterlist syntax documentation in your default web "
-        "browser."
-msgstr  "Открывает документацию по синтаксису мастерлиста в браузере по "
-        "умолчанию."
-
-#: src/gui/main_window.cpp:314
-msgid   "Open &Version History"
-msgstr  "&История версий"
-
-#: src/gui/main_window.cpp:315
-msgid   "Opens the BOSS version history in your default web browser."
-msgstr  "Открывает историю версий BOSS в браузере по умолчанию."
-
-#: src/gui/main_window.cpp:317
-msgid   "View &Copyright Licenses"
-msgstr  "&Лицензия"
-
-#: src/gui/main_window.cpp:318
-msgid   "View the GNU General Public License v3.0 and GNU Free Documentation "
-        "License v1.3."
-msgstr  "Просмотр GNU General Public License v3.0 и GNU Free Documentation "
-        "License v1.3."
-
-#: src/gui/main_window.cpp:321
-msgid   "&About BOSS..."
-msgstr  "&О BOSS..."
-
-#: src/gui/main_window.cpp:322
-msgid   "Shows information about BOSS."
-msgstr  "Показать информацию о BOSS"
-
-#: src/gui/main_window.cpp:323
-msgid   "&Help"
-msgstr  "&Справка"
-
-#: src/gui/main_window.cpp:337
-msgid   "Output Options"
-msgstr  "Опции вывода"
-
-#: src/gui/main_window.cpp:342
-msgid   "Show BOSS Log On Completion"
-msgstr  "Открыть лог BOSS по завершению"
-
-#: src/gui/main_window.cpp:343
-msgid   "Display File CRCs"
-msgstr  "Показать CRC файлов"
-
-#: src/gui/main_window.cpp:344
-msgid   "BOSS Log Format: "
-msgstr  "Формат лога BOSS: "
-
-#: src/gui/main_window.cpp:352
-msgid   "Edit User Rules"
-msgstr  "Правила"
-
-#: src/gui/main_window.cpp:353
-msgid   "Run BOSS"
-msgstr  "Запуск BOSS"
-
-#: src/gui/main_window.cpp:354
-msgid   "View BOSS Log"
-msgstr  "Лог BOSS"
-
-#: src/gui/main_window.cpp:363
-msgid   "Run Options"
-msgstr  "Открыть опции"
-
-#: src/gui/main_window.cpp:369
-msgid   "Sort Plugins"
-msgstr  "Сортировать плагины"
-
-#: src/gui/main_window.cpp:372
-msgid   "Update Masterlist"
-msgstr  "Обновить мастерлист"
-
-#: src/gui/main_window.cpp:373
-msgid   "Perform Trial Run"
-msgstr  "Выполнить тестовый запуск"
-
-#: src/gui/main_window.cpp:378
-msgid   "Update Masterlist Only"
-msgstr  "Только обновить мастерлист"
-
-#: src/gui/main_window.cpp:382
-msgid   "Undo Changes"
-msgstr  "Отмена изменений"
-
-#: src/gui/main_window.cpp:383
-msgid   "Undo Level: "
-msgstr  "Уровень отмены: "
-
-#: src/gui/main_window.cpp:392
-msgid   "This decides both the format of BOSSlog generated when you click the "
-        "\"Run BOSS\" button and the BOSSlog format opened when you click the "
-        "\"View BOSSlog\" button."
-msgstr  "Устанавливает формат лога BOSS, генерируемого, когда вы нажимаете "
-        "кнопку \"Запуск BOSS\" и формат лога, открытого нажатием кнопки "
-        "\"Открыть лог BOSS\"."
-
-#: src/gui/main_window.cpp:393
-msgid   "The format of BOSSlog this opens is decided by the setting of the "
-        "\"BOSSlog Format\" Output Option above."
-msgstr  "Формат открываемого лога BOSS, задается вышестоящей опцией - "
-        "\"Формат лога BOSS\"."
-
-#: src/gui/main_window.cpp:394
-msgid   "Runs BOSS, simulating its changes to your load order, but doesn't "
-        "actually reorder your mods."
-msgstr  "Запускает BOSS, имитируя изменения порядка загрузки, но в "
-        "действительности, не меняет порядок ваших модов."
-
-#: src/gui/main_window.cpp:446
-msgid   "Ready"
-msgstr  "Готов"
-
-#: src/gui/main_window.cpp:454
-msgid   "BOSS: Settings"
-msgstr  "BOSS: Настройки"
-
-#: src/gui/main_window.cpp:470 src/gui/user_rule_editor.cpp:408
-#: src/gui/user_rule_editor.cpp:430
-msgid   "BOSS: Working..."
-msgstr  "BOSS: Работает..."
-
-#: src/gui/main_window.cpp:471 src/gui/main_window.cpp:530 src/boss_cli.cpp:413
+#: src/boss_cli.cpp:413
 msgid   "BOSS working..."
 msgstr  "BOSS работает..."
 
-#: src/gui/main_window.cpp:496 src/gui/user_rule_editor.cpp:414
 #: src/boss_cli.cpp:377
 msgid   "Updating to the latest masterlist from the online repository..."
 msgstr  "Обновление до последнего мастерлиста из сетевого хранилища..."
 
-#: src/gui/main_window.cpp:500 src/boss_cli.cpp:381
+#: src/boss_cli.cpp:381
 #, boost-format
 msgid   "Masterlist updated; at revision: %1%."
 msgstr  "Мастерлист обновлен. Версия: %1%."
 
-#: src/gui/main_window.cpp:504 src/gui/user_rule_editor.cpp:423
 #: src/boss_cli.cpp:385
 msgid   "Error: masterlist update failed."
 msgstr  "Ошибка: обновление мастерлиста не удалось."
 
-#: src/gui/main_window.cpp:505 src/gui/user_rule_editor.cpp:424
 #: src/boss_cli.cpp:386
 #, boost-format
 msgid   "Details: %1%"
 msgstr  "Детали: %1%"
 
-#: src/gui/main_window.cpp:511 src/boss_cli.cpp:392
+#: src/boss_cli.cpp:392
 #, boost-format
 msgid   "Masterlist updating disabled; at revision: %1%."
 msgstr  "Обновление мастерлиста отключено. Версия: %1%."
 
-#: src/gui/main_window.cpp:550 src/gui/main_window.cpp:607
-#: src/gui/main_window.cpp:660 src/boss_cli.cpp:423 src/boss_cli.cpp:469
+#: src/boss_cli.cpp:423 src/boss_cli.cpp:469
 #: src/boss_cli.cpp:511
 #, boost-format
 msgid   "Critical Error: %1%"
 msgstr  "Критическая ошибка: %1%"
 
-#: src/gui/main_window.cpp:691 src/gui/main_window.cpp:714
-#, boost-format
-msgid   "Error: \"%1%\" cannot be found."
-msgstr  "Ошибка: \"%1%\" не найден"
-
-#: src/gui/main_window.cpp:726
-msgid   "Load order sorting for Oblivion, Skyrim, Fallout 3 and Fallout: New "
-        "Vegas."
-msgstr  "Сортировка порядка загрузки для Oblivion, Skyrim, Fallout 3 и "
-        "Fallout: New Vegas."
-
-#: src/gui/main_window.cpp:834 src/gui/user_rule_editor.cpp:401
-#: src/gui/user_rule_editor.cpp:775 src/gui/user_rule_editor.cpp:796
-msgid   "BOSS: User Rules Manager"
-msgstr  "BOSS: Менеджер пользовательских правил"
-
-#: src/gui/main_window.cpp:849 src/gui/main_window.cpp:864
-#: src/gui/user_rule_editor.cpp:282 src/gui/user_rule_editor.cpp:441
-#: src/gui/user_rule_editor.cpp:479
-#, boost-format
-msgid   "Error: %1%"
-msgstr  "Ошибка: %1%"
-
-#: src/gui/element_ids.cpp:67
-#, boost-format
-msgid   "Downloading masterlist: %1% of %2% objects (%3% KB)"
-msgstr  "Загрузка мастерлиста: %1% из %2% объектов (%3% KB)"
-
-#: src/gui/element_ids.cpp:69
-msgid   "Are you sure you want to cancel?"
-msgstr  "Вы уверены, что хотите отменить?"
-
-#: src/gui/element_ids.cpp:70
-msgid   "BOSS: Updater"
-msgstr  "BOSS: Обновление"
-
-#: src/gui/user_rule_editor.cpp:122
-msgid   "Rule Syntax Error: Cannot sort a plugin relative to a group."
-msgstr  "Ошибка в синтаксисе правила: Нельзя сортировать плагин по отношению "
-        "к группе"
-
-#: src/gui/user_rule_editor.cpp:129
-msgid   "Rule Syntax Error: Cannot insert into a plugin."
-msgstr  "Ошибка в синтаксисе правила: Нельзя вставить в плагин"
-
-#: src/gui/user_rule_editor.cpp:138
-msgid   "Rule Syntax Error: Cannot sort a group relative to a plugin."
-msgstr  "Ошибка в синтаксисе правила: Нельзя отсортировать группу по "
-        "отношению к плагину"
-
-#: src/gui/user_rule_editor.cpp:145
-msgid   "Rule Syntax Error: Cannot insert groups."
-msgstr  "Ошибка в синтаксисе правила: Нельзя вставить группу"
-
-#: src/gui/user_rule_editor.cpp:238 src/gui/user_rule_editor.cpp:892
-#: src/gui/user_rule_editor.cpp:914
-msgid   "User Rules Manager"
-msgstr  "Менеджер пользовательских правил"
-
-#: src/gui/user_rule_editor.cpp:250
-#, boost-format
-msgid   "The rule sorting the unrecognised plugin \"%1%\" has been disabled "
-        "as the plugin is now recognised. If you wish to override its "
-        "position in the masterlist, re-enable the rule."
-msgstr  "Правило, сортирующее неизвестные плагины \"%1%\", было отключено, "
-        "так как плагин теперь известен. Если вы желаете изменить его позицию "
-        "в мастерлисте, включите правило заново."
-
-#: src/gui/user_rule_editor.cpp:251
-msgid   "BOSS: Rule Disabled"
-msgstr  "BOSS: Правило отключено"
-
-#: src/gui/user_rule_editor.cpp:264 src/output/boss_log.cpp:160
+#: src/output/boss_log.cpp:160
 #: src/output/boss_log.cpp:295
 msgid   "User Rules"
 msgstr  "Пользовательские правила"
 
-#: src/gui/user_rule_editor.cpp:400
-#, boost-format
-msgid   "The User Rules Manager requires the BOSS masterlist for %1% to have "
-        "been downloaded, but it cannot be detected. Do you wish to download "
-        "the latest masterlist now?"
-msgstr  "Менеджер пользовательских правил требует загруженного мастерлиста "
-        "для %1%, но не может его обнаружить. Желаете ли вы загрузить "
-        "последний мастерлист сейчас?"
-
-#: src/gui/user_rule_editor.cpp:409 src/gui/user_rule_editor.cpp:431
-msgid   "Initialising User Rules Manager..."
-msgstr  "Инициализация менеджера пользовательских правил..."
-
-#: src/gui/user_rule_editor.cpp:419
-#, boost-format
-msgid   "Masterlist revision: %1%."
-msgstr  "Версия мастерлиста: %1%."
-
-#: src/gui/user_rule_editor.cpp:455
-msgid   "after"
-msgstr  "после"
-
-#: src/gui/user_rule_editor.cpp:455
-msgid   "before"
-msgstr  "перед"
-
-#: src/gui/user_rule_editor.cpp:457
-msgid   "top"
-msgstr  "вверх"
-
-#: src/gui/user_rule_editor.cpp:457
-msgid   "bottom"
-msgstr  "вниз"
-
-#: src/gui/user_rule_editor.cpp:496
-msgid   "Rule Editor"
-msgstr  "Редактор правил"
-
-#: src/gui/user_rule_editor.cpp:499
-msgid   "For"
-msgstr  "Для"
-
-#: src/gui/user_rule_editor.cpp:503
-msgid   "Sort Item"
-msgstr  "Сортировать объект"
-
-#: src/gui/user_rule_editor.cpp:506
-msgid   "Sort"
-msgstr  "Сортировать"
-
-#: src/gui/user_rule_editor.cpp:512
-msgid   "Insert at the"
-msgstr  "Вставить в"
-
-#: src/gui/user_rule_editor.cpp:514
-msgid   "of"
-msgstr  "из"
-
-#: src/gui/user_rule_editor.cpp:518 src/output/output.cpp:565
+#: src/output/output.cpp:565
 msgid   "Add the following messages:"
 msgstr  "Добавляет следующие сообщения:"
-
-#: src/gui/user_rule_editor.cpp:522
-msgid   "Replace existing messages"
-msgstr  "Заменить существующие сообщения"
-
-#: src/gui/user_rule_editor.cpp:527
-msgid   "Default Plugin Messages"
-msgstr  "Сообщения плагина по умолчанию"
-
-#: src/gui/user_rule_editor.cpp:547
-msgid   "Installed Plugins"
-msgstr  "Установленные плагины"
-
-#: src/gui/user_rule_editor.cpp:548
-msgid   "Masterlist"
-msgstr  "Мастерлист"
-
-#: src/gui/user_rule_editor.cpp:555
-msgid   "Create New Rule"
-msgstr  "Создать новое правило"
-
-#: src/gui/user_rule_editor.cpp:556
-msgid   "Save Edited Rule"
-msgstr  "Сохранить измененное правило"
-
-#: src/gui/user_rule_editor.cpp:557
-msgid   "Delete Rule"
-msgstr  "Удалить правило"
-
-#: src/gui/user_rule_editor.cpp:559
-msgid   "Move Rule Up"
-msgstr  "Переместить правило выше"
-
-#: src/gui/user_rule_editor.cpp:560
-msgid   "Move Rule Down"
-msgstr  "Переместить правило ниже"
-
-#: src/gui/user_rule_editor.cpp:562
-msgid   "Save and Exit"
-msgstr  "Сохранить и выйти"
-
-#: src/gui/user_rule_editor.cpp:582
-msgid   "Messages must be entered in the correct format. See the User Rules "
-        "Readme for more information."
-msgstr  "Сообщения должны быть введены в корректном формате. Смотрите "
-        "описание пользовательских правил, для получения большей информации."
-
-#: src/gui/user_rule_editor.cpp:758 src/gui/user_rule_editor.cpp:785
-#, boost-format
-msgid   "Rule Syntax Error: %1% Please correct the mistake before continuing."
-msgstr  "Ошибка в синтаксисе правила: %1% Пожалуйста исправьте ошибку, перед "
-        "продолжением."
-
-#: src/gui/user_rule_editor.cpp:774
-msgid   "Are you sure you want to save your changes to the selected rule?"
-msgstr  "Вы уверены, что хотите сохранить изменения в выбранном правиле?"
-
-#: src/gui/user_rule_editor.cpp:795
-msgid   "Are you sure you want to delete the selected rule?"
-msgstr  "Вы уверены, что хотите удалить выбранное правило?"
-
-#: src/gui/user_rule_editor.cpp:934
-msgid   "No mod is specified to sort relative to."
-msgstr  "Не указан мод, по отношению к которому сортировать."
-
-#: src/gui/user_rule_editor.cpp:937
-msgid   "Cannot sort a plugin relative to a group."
-msgstr  "Нельзя отсортировать плагин относительно группы."
-
-#: src/gui/user_rule_editor.cpp:943
-msgid   "No group is specified to insert into."
-msgstr  "Не указана группа для вставки"
-
-#: src/gui/user_rule_editor.cpp:946
-msgid   "Cannot insert into a plugin."
-msgstr  "Нельзя вставить в плагин"
-
-#: src/gui/user_rule_editor.cpp:953
-msgid   "Cannot add messages when none are given."
-msgstr  "Нельзя добавлять сообщения, когда ничего не задано."
-
-#: src/gui/user_rule_editor.cpp:958
-msgid   "No rule mod is specified."
-msgstr  "Нет указанного в правиле мода."
-
-#: src/gui/user_rule_editor.cpp:964
-msgid   "No group is specified to sort relative to."
-msgstr  "Не указана группа, по отношению к которой сортировать."
-
-#: src/gui/user_rule_editor.cpp:967
-msgid   "Cannot sort a group relative to a plugin."
-msgstr  "Нельзя сортировать группу по отношению к плагину"
-
-#: src/gui/user_rule_editor.cpp:971
-msgid   "Cannot insert groups."
-msgstr  "Невозможно вставлять группы"
-
-#: src/gui/user_rule_editor.cpp:976
-msgid   "Cannot add messages to groups."
-msgstr  "Нельзя добавить сообщения к группе"
-
-#: src/gui/user_rule_editor.cpp:982
-msgid   "The rule mod is not being sorted nor having its attached messages "
-        "altered."
-msgstr  "Правило мода не может быть отсортировано, не имея добавленных им "
-        "измененных сообщений."
 
 #: src/output/boss_log.cpp:157 src/output/boss_log.cpp:188
 msgid   "Summary"
